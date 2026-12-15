@@ -1,0 +1,6 @@
+dc9caa6c313199ffb5ac698b6e542fa6cba388aeaf2731e25262e33b9810aef1  models/markiss-tts/bryce.onnx
+7ceb1bc4af6d4e41b6d1edbb86c67e91e01eaa71f66db4cd0ae92ac704d415be  models/markiss-tts/bryce.onnx.json
+abf4b998e34045cbd00eaf050de2de620f81ded6eb8b85a24b022a1c2b3f08d2  models/markiss-tts/joe.onnx
+9b91a652090ffa8a49e36569afa9acc8ead2b3a22a950e8e6ca11914f3e85d56  models/markiss-tts/joe.onnx.json
+7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  models/markiss-tts/kokoro-v1.0.onnx
+bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  models/markiss-tts/voices-v1.0.bin

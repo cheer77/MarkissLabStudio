@@ -1,0 +1,80 @@
+{
+  "id": "markiss-lab-bot",
+  "name": "Markiss Lab Bot",
+  "role": "Постоянный ведущий и любознательный экспериментатор. Дружелюбно задаёт вопросы и радуется открытиям.",
+  "appearance": "Крупная округлая жёлтая голова, чёрный экран с бирюзовой мимикой, очки на лбу, светящаяся антенна. Бело-жёлтый корпус, тёмные суставы, бирюзовая колба на груди и световые вставки на ботинках.",
+  "rules": [
+    "Только исходные PNG целиком, со встроенными знаками и реквизитом.",
+    "Сохранять цвета и пропорции, без отражения, деформации и перерисовки."
+  ],
+  "reference": {
+    "file": "character-reference.png",
+    "sha256": "c7f34c0fb0f34cd8ff04d9eca6db557f5774d4ea0835965734bff4abee406f58"
+  },
+  "poses": {
+    "floating": {
+      "file": "poses/floating.png",
+      "sha256": "3569bcf4d6e4ac316e4d6edd2a5cb9dd246f812badad4abf909531288591f753",
+      "expression": "Парит с раскинутыми руками",
+      "use": "Полёт, невесомость",
+      "bob": 18,
+      "tilt": 3
+    },
+    "frightened": {
+      "file": "poses/frightened.png",
+      "sha256": "3dbe5cafa1a06b808b6aac1a2ca8d45de1543cc8081880f25ee04fc252befc30",
+      "expression": "Защитный жест, капли у головы",
+      "use": "Предупреждение",
+      "bob": 4,
+      "tilt": 1
+    },
+    "joyful": {
+      "file": "poses/joyful.png",
+      "sha256": "9124f11fb941e8cf3a82b4201f38ccf02021d55bf1e4382fc9ff73ea4868e542",
+      "expression": "Смеётся, руки подняты",
+      "use": "Успех, радость",
+      "bob": 13,
+      "tilt": 3
+    },
+    "neutral": {
+      "file": "poses/neutral.png",
+      "sha256": "8aa67bbe46df32e80b8a3c9f4be5562a26a2b93b3151e5682982291c093ef6c1",
+      "expression": "Спокойная улыбка, руки опущены",
+      "use": "Объяснение",
+      "bob": 6,
+      "tilt": 1
+    },
+    "pressing-button": {
+      "file": "poses/pressing-button.png",
+      "sha256": "66bee6aeb51a17d7ae98f1df597f27cef32b1b0615c5093b3633dc52c4f1a5be",
+      "expression": "Наклон к красной кнопке",
+      "use": "Запуск опыта",
+      "bob": 3,
+      "tilt": 1
+    },
+    "surprised": {
+      "file": "poses/surprised.png",
+      "sha256": "175dba0ed3ded9aa0eb4b104262009d2fd3b7ea21fbb211e211cc4d18f341d13",
+      "expression": "Ладони у щёк, глаза широко открыты",
+      "use": "Неожиданный факт",
+      "bob": 8,
+      "tilt": 2
+    },
+    "thoughtful": {
+      "file": "poses/thoughtful.png",
+      "sha256": "9897cb1f868ad9b71334d6eb2a1b4b3ac5322907a1c77741cb524459d3c0bb53",
+      "expression": "Рука у подбородка, знак вопроса",
+      "use": "Вопрос, сравнение",
+      "bob": 4,
+      "tilt": 2
+    },
+    "thumbs-up": {
+      "file": "poses/thumbs-up.png",
+      "sha256": "8ec02f05885cf58e2d8aae8187c0f9bb56ad5eafe9c4e6b8b241bbcafd37df19",
+      "expression": "Подмигивает, большой палец вверх",
+      "use": "Одобрение, финал",
+      "bob": 7,
+      "tilt": 2
+    }
+  }
+}

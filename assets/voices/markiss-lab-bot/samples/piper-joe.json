@@ -1,0 +1,42 @@
+{
+  "voice": "joe",
+  "duration": 10.747583333333333,
+  "lufs": "-17.24",
+  "peak": "-2.31",
+  "startup": 0.20831604092381895,
+  "inference": 0.27956645796075463,
+  "elapsed": 1.9299347079358995,
+  "peakMiB": 241.890625,
+  "lines": [
+    {
+      "text": "Hey, scientists! I'm Markiss Lab Bot!",
+      "start": 0.0,
+      "end": 2.8160416666666666,
+      "frame": 0
+    },
+    {
+      "text": "What would happen if gravity disappeared for just five seconds?",
+      "start": 3.076041666666667,
+      "end": 6.185854166666667,
+      "frame": 92
+    },
+    {
+      "text": "Let's find out!",
+      "start": 6.5058541666666665,
+      "end": 7.4621875,
+      "frame": 195
+    },
+    {
+      "text": "Oh...",
+      "start": 7.9321875,
+      "end": 8.315479166666666,
+      "frame": 238
+    },
+    {
+      "text": "I probably shouldn't have pressed that button!",
+      "start": 8.605479166666667,
+      "end": 10.497583333333333,
+      "frame": 258
+    }
+  ]
+}

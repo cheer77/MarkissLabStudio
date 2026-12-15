@@ -1,0 +1,172 @@
+[
+  {
+    "scene": 1,
+    "text": "What if Earth's gravity disappeared for just five seconds?",
+    "delivery": "curious",
+    "pause": 0.435,
+    "pose": "pressing-button",
+    "environment": "main",
+    "speed": 0.83,
+    "cut": 0
+  },
+  {
+    "scene": 2,
+    "text": "Everything would suddenly become weightless.",
+    "delivery": "bright",
+    "pause": 0.305,
+    "pose": "floating",
+    "environment": "workbench",
+    "speed": 0.83,
+    "cut": 4.32
+  },
+  {
+    "scene": 2,
+    "text": "Even me!",
+    "delivery": "excited",
+    "pause": 0.585,
+    "pose": "surprised",
+    "environment": "workbench",
+    "speed": 0.83,
+    "cut": 4.32
+  },
+  {
+    "scene": 3,
+    "text": "Cars could lose traction, and a tiny jump could send you drifting away.",
+    "delivery": "bright",
+    "pause": 0.415,
+    "pose": "floating",
+    "environment": "city-zero-gravity",
+    "speed": 0.83,
+    "cut": 8.65
+  },
+  {
+    "scene": 4,
+    "text": "But Earth would keep spinning!",
+    "delivery": "excited",
+    "pause": 0.29500000000000004,
+    "pose": "thoughtful",
+    "environment": "earth",
+    "speed": 0.79,
+    "cut": 14.24
+  },
+  {
+    "scene": 4,
+    "text": "Objects would continue moving because of inertia.",
+    "delivery": "plain",
+    "pause": 0.515,
+    "pose": "thoughtful",
+    "environment": "earth",
+    "speed": 0.83,
+    "cut": 14.24
+  },
+  {
+    "scene": 5,
+    "text": "Even the oceans and atmosphere would begin to shift.",
+    "delivery": "curious",
+    "pause": 0.34500000000000003,
+    "pose": "surprised",
+    "environment": "ocean-atmosphere",
+    "speed": 0.83,
+    "cut": 20.3
+  },
+  {
+    "scene": 5,
+    "text": "But they wouldn't disappear in five seconds.",
+    "delivery": "plain",
+    "pause": 0.625,
+    "pose": "thumbs-up",
+    "environment": "ocean-atmosphere",
+    "speed": 0.79,
+    "cut": 20.3
+  },
+  {
+    "scene": 6,
+    "text": "Three...",
+    "delivery": "plain",
+    "pause": 0.445,
+    "pose": "surprised",
+    "environment": "main",
+    "speed": 0.8,
+    "cut": 27.62
+  },
+  {
+    "scene": 6,
+    "text": "two...",
+    "delivery": "curious",
+    "pause": 0.425,
+    "pose": "frightened",
+    "environment": "main",
+    "speed": 0.8,
+    "cut": 27.62
+  },
+  {
+    "scene": 6,
+    "text": "one...",
+    "delivery": "oops",
+    "pause": 0.485,
+    "pose": "frightened",
+    "environment": "main",
+    "speed": 0.8,
+    "cut": 27.62
+  },
+  {
+    "scene": 7,
+    "text": "Gravity is back!",
+    "delivery": "excited",
+    "pause": 0.395,
+    "pose": "frightened",
+    "environment": "workbench",
+    "speed": 0.83,
+    "cut": 31.72
+  },
+  {
+    "scene": 7,
+    "text": "Floating objects would fall.",
+    "delivery": "plain",
+    "pause": 0.215,
+    "pose": "neutral",
+    "environment": "workbench",
+    "speed": 0.83,
+    "cut": 31.72
+  },
+  {
+    "scene": 7,
+    "text": "Ouch!",
+    "delivery": "excited",
+    "pause": 0.435,
+    "pose": "surprised",
+    "environment": "workbench",
+    "speed": 0.83,
+    "cut": 31.72
+  },
+  {
+    "scene": 7,
+    "text": "Maybe gravity isn't so boring after all.",
+    "delivery": "comic",
+    "pause": 0.5449999999999999,
+    "pose": "joyful",
+    "environment": "workbench",
+    "speed": 0.83,
+    "cut": 31.72
+  },
+  {
+    "scene": 8,
+    "text": "What should we switch off next?",
+    "delivery": "curious",
+    "pause": 0.385,
+    "pose": "thoughtful",
+    "environment": "main",
+    "speed": 0.79,
+    "cut": 40.36
+  },
+  {
+    "scene": 8,
+    "text": "Follow Markiss Lab!",
+    "delivery": "excited",
+    "pause": 1.23,
+    "pose": "thumbs-up",
+    "environment": "main",
+    "speed": 0.79,
+    "cut": 40.36
+  }
+]

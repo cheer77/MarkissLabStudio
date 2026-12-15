@@ -1,0 +1,1706 @@
+[
+  {
+    "file": "SFX_MiniPack/ Clock | Hearbeats (Часы | Сердцебиение)/Clock1.mp3",
+    "duration": 6.086531,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/ Clock | Hearbeats (Часы | Сердцебиение)/Clock2.mp3",
+    "duration": 13.766531,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/ Clock | Hearbeats (Часы | Сердцебиение)/Clock3.mp3",
+    "duration": 8.176313,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/ Clock | Hearbeats (Часы | Сердцебиение)/Clock4.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/ Clock | Hearbeats (Часы | Сердцебиение)/Clock5.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/ Clock | Hearbeats (Часы | Сердцебиение)/Hearbeats1.mp3",
+    "duration": 7.915094,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/ Clock | Hearbeats (Часы | Сердцебиение)/Hearbeats2.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/ Clock | Hearbeats (Часы | Сердцебиение)/Hearbeats3.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/ Clock | Hearbeats (Часы | Сердцебиение)/Hearbeats4.mp3",
+    "duration": 16.039156,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Город.mp3",
+    "duration": 62.56325,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Дождь.mp3",
+    "duration": 63.94775,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Лампа_Неоновая.mp3",
+    "duration": 4.806531,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Лес.mp3",
+    "duration": 64.679156,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Лягушки в болоте.mp3",
+    "duration": 163.604875,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Море.mp3",
+    "duration": 71.810594,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Ночь в поле.mp3",
+    "duration": 65.563397,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Ночь_Лес.mp3",
+    "duration": 62.798344,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Огонь.mp3",
+    "duration": 10.448969,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Океан.mp3",
+    "duration": 180.271,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Поезд.mp3",
+    "duration": 51.957531,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Птицы.mp3",
+    "duration": 31.84325,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Ручей.mp3",
+    "duration": 109.374688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Ambience (Звуки природы)/Сверчки.mp3",
+    "duration": 170.31835,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera1.mp3",
+    "duration": 1.384469,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera10.mp3",
+    "duration": 0.679156,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera11.mp3",
+    "duration": 0.653063,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera12.mp3",
+    "duration": 0.809781,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera2.mp3",
+    "duration": 1.462844,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera3.mp3",
+    "duration": 1.436719,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera4.mp3",
+    "duration": 0.914281,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera5.mp3",
+    "duration": 0.522438,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera6.mp3",
+    "duration": 2.011406,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera7.mp3",
+    "duration": 1.854688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera8.mp3",
+    "duration": 22.099594,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Camera (Камера)/Camera9.mp3",
+    "duration": 1.5,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/AppleClick.MP3",
+    "duration": 0.261188,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/AppleClick2.MP3",
+    "duration": 0.261188,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/AppleClick3.MP3",
+    "duration": 0.287313,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/AppleClick4.MP3",
+    "duration": 0.235063,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/AppleClick5.MP3",
+    "duration": 0.208938,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Bells1.mp3",
+    "duration": 2.351,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Bells2.mp3",
+    "duration": 2.351,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Bells3.mp3",
+    "duration": 6.086531,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Bells4.mp3",
+    "duration": 1.671813,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Bells5.mp3",
+    "duration": 1.462844,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Bells6.mp3",
+    "duration": 3.000979,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Bells7.mp3",
+    "duration": 6.25,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Click.mp3",
+    "duration": 0.96,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Click1.mp3",
+    "duration": 1.68,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Click2.mp3",
+    "duration": 0.339594,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Click3.mp3",
+    "duration": 20.035906,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Click4.mp3",
+    "duration": 0.365688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Click5.mp3",
+    "duration": 0.548563,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Click6.mp3",
+    "duration": 0.149958,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Click7.mp3",
+    "duration": 0.392125,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Pop1.mp3",
+    "duration": 0.942563,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Pop2.mp3",
+    "duration": 0.731406,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Pop3.mp3",
+    "duration": 1.201625,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Pop4.mp3",
+    "duration": 0.391813,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Pop5.mp3",
+    "duration": 0.653063,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Pop6.mp3",
+    "duration": 0.391813,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Pop7.mp3",
+    "duration": 1.788042,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/Pop8.mp3",
+    "duration": 9.516896,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/UI_click1.mp3",
+    "duration": 0.234375,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/UI_click2.mp3",
+    "duration": 2.430292,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/UI_click3.mp3",
+    "duration": 2.093563,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Click | Bells | Pops (Клики)/snapchat-message.mp3",
+    "duration": 3.032,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Counter (Счетчик)/Counter1.mp3",
+    "duration": 3.500406,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Counter (Счетчик)/Counter2.mp3",
+    "duration": 5.190875,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Counter (Счетчик)/Counter3.mp3",
+    "duration": 13.299271,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Counter (Счетчик)/Counter4.mp3",
+    "duration": 7.502708,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Counter (Счетчик)/Counter5.mp3",
+    "duration": 13.714281,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Glitch (Глитч)/Glitch1.wav",
+    "duration": 2.08,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Glitch (Глитч)/Glitch2.wav",
+    "duration": 1.04,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Glitch (Глитч)/Glitch3.wav",
+    "duration": 1.04,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Glitch (Глитч)/Glitch4.wav",
+    "duration": 2.569229,
+    "codec_name": "pcm_s16le",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Glitch (Глитч)/Glitch5.wav",
+    "duration": 0.68,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Glitch (Глитч)/Glitch6.wav",
+    "duration": 1.04,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Glitch (Глитч)/Glitch7.wav",
+    "duration": 3.003016,
+    "codec_name": "pcm_s16le",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Glitch (Глитч)/Glitch8.wav",
+    "duration": 2.0,
+    "codec_name": "pcm_s16le",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Hits (Удары)/Hit1.mp3",
+    "duration": 2.664469,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Hits (Удары)/Hit2.mp3",
+    "duration": 2.821219,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Hits (Удары)/Hit3.mp3",
+    "duration": 1.697938,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Hits (Удары)/Hit4.mp3",
+    "duration": 3.422031,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Hits (Удары)/Hit5.mp3",
+    "duration": 2.977938,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Hits (Удары)/Hit6.mp3",
+    "duration": 9.926531,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Hits (Удары)/Hit7.mp3",
+    "duration": 3.239156,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Hits (Удары)/Hit8.mp3",
+    "duration": 5.642438,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Hits (Удары)/Hit9.mp3",
+    "duration": 4.85875,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Keyboard (Клавиатура)/Keyboard1.mp3",
+    "duration": 33.201625,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Keyboard (Клавиатура)/Keyboard2.mp3",
+    "duration": 31.111813,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Keyboard (Клавиатура)/Keyboard3.mp3",
+    "duration": 2.037531,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Keyboard (Клавиатура)/Keyboard4.mp3",
+    "duration": 63.268563,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Keyboard (Клавиатура)/Keyboard5.mp3",
+    "duration": 66.533875,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Keyboard (Клавиатура)/Keyboard6.mp3",
+    "duration": 5.224469,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Marker (Маркер)/Marker1.mp3",
+    "duration": 10.417917,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Marker (Маркер)/Marker2.mp3",
+    "duration": 17.382167,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Marker (Маркер)/Marker3.mp3",
+    "duration": 14.799917,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Marker (Маркер)/Marker4.mp3",
+    "duration": 1.13225,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Marker (Маркер)/Marker5.mp3",
+    "duration": 10.783083,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Marker (Маркер)/Marker6.mp3",
+    "duration": 7.967344,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Marker (Маркер)/Marker7.mp3",
+    "duration": 5.06775,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Marker (Маркер)/Marker8.mp3",
+    "duration": 5.564063,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money1.mp3",
+    "duration": 5.088,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money10.mp3",
+    "duration": 1.436719,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money2.mp3",
+    "duration": 3.111474,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money3.mp3",
+    "duration": 4.422688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money4.mp3",
+    "duration": 84.74925,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money5.mp3",
+    "duration": 6.799563,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money6.mp3",
+    "duration": 10.21127,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 1,
+    "r_frame_rate": "0/0",
+    "side_data_list": [
+      {}
+    ],
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money7.mp3",
+    "duration": 1.920604,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money8.mp3",
+    "duration": 5.511813,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Money (Деньги)/Money9.mp3",
+    "duration": 1.436719,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/Apple Notification.mp3",
+    "duration": 1.933063,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/BUILD-UP.mp3",
+    "duration": 1.959156,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/Digital counting 2.mp3",
+    "duration": 7.267869,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/Digital counting.mp3",
+    "duration": 7.267869,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/Display Digits 3.mp3",
+    "duration": 3.500406,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/Microsoft Windows XP Error - Sound Effect (HD)-0lhhrUuw2N8-128k-1655433026313.mp3",
+    "duration": 3.108563,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/UI Data Loading Sound Effect 2.mp3",
+    "duration": 13.897125,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/UI Data Loading Sound Effect.mp3",
+    "duration": 13.897125,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/Wrong Answer.mp3",
+    "duration": 1.201625,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/car.mp3",
+    "duration": 0.835906,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/correct sfx.mp3",
+    "duration": 1.488969,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/good-idea.mp3",
+    "duration": 3.55265,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/mixkit-fast-tape-rewind-cinematic-transition-1092.mp3",
+    "duration": 1.959156,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/mixkit-metal-hit-woosh-1485.mp3",
+    "duration": 0.522438,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Other | Остальное/mixkit-space-impact-774.mp3",
+    "duration": 4.989375,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Paper (Бумага)/Paper1.mp3",
+    "duration": 2.925688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Paper (Бумага)/Paper2.mp3",
+    "duration": 0.757531,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Paper (Бумага)/Paper3.mp3",
+    "duration": 2.40325,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Paper (Бумага)/Paper4.mp3",
+    "duration": 2.481625,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser1.mp3",
+    "duration": 2.390313,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser10.MP3",
+    "duration": 0.862,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser11.MP3",
+    "duration": 1.462813,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser12.mp3",
+    "duration": 9.404063,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser13.mp3",
+    "duration": 7.52325,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser14.mp3",
+    "duration": 3.082438,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser2.mp3",
+    "duration": 9.851521,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser3.mp3",
+    "duration": 0.972854,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser4.mp3",
+    "duration": 2.496979,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser5.mp3",
+    "duration": 4.431708,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser6.mp3",
+    "duration": 4.102,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser7.mp3",
+    "duration": 7.75,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser8.mp3",
+    "duration": 3.593771,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Riser (Разгон)/Riser9.MP3",
+    "duration": 2.377125,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Subdrop (Басс)/Subdrop1.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Subdrop (Басс)/Subdrop2.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Subdrop (Басс)/Subdrop3.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Subdrop (Басс)/Subdrop4.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Subdrop (Басс)/Subdrop5.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Subdrop (Басс)/Subdrop6.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Subdrop (Басс)/Subdrop7.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Subdrop (Басс)/Subdrop8.mp3",
+    "duration": 8.045688,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/DeepWhoosh1.mp3",
+    "duration": 1.569458,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/DeepWhoosh2.mp3",
+    "duration": 1.549479,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/DeepWhoosh3.mp3",
+    "duration": 2.358229,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Fire1.mp3",
+    "duration": 2.115906,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Fire2.mp3",
+    "duration": 4.153469,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Fire3.mp3",
+    "duration": 0.835906,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Fire4.mp3",
+    "duration": 6.034281,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Fire5.mp3",
+    "duration": 2.089781,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Long1.mp3",
+    "duration": 2.220406,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Long2.mp3",
+    "duration": 3.186938,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Long3.mp3",
+    "duration": 2.533875,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Long4.mp3",
+    "duration": 2.272625,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Long5.mp3",
+    "duration": 4.048969,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Long6.mp3",
+    "duration": 9.49125,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Long7.wav",
+    "duration": 4.448,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "96000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Long8.wav",
+    "duration": 3.659,
+    "codec_name": "pcm_s24le",
+    "sample_rate": "96000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Normal.mp3",
+    "duration": 2.179708,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Normal1.mp3",
+    "duration": 4.048969,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Normal2.mp3",
+    "duration": 4.048969,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Normal3.mp3",
+    "duration": 4.048969,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Normal4.mp3",
+    "duration": 2.168156,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Normal5.mp3",
+    "duration": 1.515094,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Normal6.mp3",
+    "duration": 2.605292,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Normal7.mp3",
+    "duration": 2.761688,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Normal8.mp3",
+    "duration": 3.191958,
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Other1.mp3",
+    "duration": 6.034281,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Other2.mp3",
+    "duration": 3.57875,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Other3.mp3",
+    "duration": 2.638344,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Other4.mp3",
+    "duration": 2.40325,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Other5.mp3",
+    "duration": 2.429375,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Short1.mp3",
+    "duration": 4.048969,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Short2.mp3",
+    "duration": 1.776313,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Short3.mp3",
+    "duration": 4.048969,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Short4.mp3",
+    "duration": 1.802438,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  },
+  {
+    "file": "SFX_MiniPack/Whoosh | Swoosh (Переходы)/Short5.mp3",
+    "duration": 4.048969,
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "error": ""
+  }
+]

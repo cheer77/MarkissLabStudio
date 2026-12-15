@@ -1,0 +1,83 @@
+{
+  "engine": "kokoro-onnx",
+  "model": "Kokoro-82M v1.0",
+  "voice": "am_fenrir",
+  "language": "en-us",
+  "speed": 0.99,
+  "pitch": 0.85,
+  "pronunciation": "Marquees",
+  "pause": 0.18,
+  "delivery": {
+    "plain": [
+      0,
+      1,
+      0
+    ],
+    "bright": [
+      0.5,
+      1.01,
+      0
+    ],
+    "curious": [
+      0.25,
+      0.97,
+      0
+    ],
+    "excited": [
+      0.9,
+      1.04,
+      0.4
+    ],
+    "oops": [
+      -0.45,
+      0.89,
+      -1.7
+    ],
+    "comic": [
+      -0.1,
+      1.01,
+      -0.6
+    ]
+  },
+  "master": {
+    "lufs": -17,
+    "limit": 0.76,
+    "highpass": 65,
+    "rms": 0.095,
+    "sampleRate": 48000,
+    "bits": 24
+  },
+  "reference": {
+    "file": "samples/kokoro-am_fenrir.wav",
+    "sha256": "63cc2fa374bdadaa790e89e26823dc9b74a661e9006ada8209358a8f17db179f",
+    "lines": [
+      {
+        "text": "Hey, scientists! I'm Markiss Lab Bot!",
+        "delivery": "bright",
+        "pause": 0.26
+      },
+      {
+        "text": "What would happen if gravity disappeared for just five seconds?",
+        "delivery": "curious",
+        "pause": 0.32
+      },
+      {
+        "text": "Let's find out!",
+        "delivery": "excited",
+        "pause": 0.47
+      },
+      {
+        "text": "Oh...",
+        "delivery": "oops",
+        "pause": 0.29
+      },
+      {
+        "text": "I probably shouldn't have pressed that button!",
+        "delivery": "comic",
+        "pause": 0.25
+      }
+    ]
+  },
+  "license": "Apache-2.0",
+  "source": "https://huggingface.co/hexgrad/Kokoro-82M/tree/main/voices"
+}
