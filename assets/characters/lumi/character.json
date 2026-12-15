@@ -1,0 +1,152 @@
+{
+ "version": 1,
+ "id": "lumi",
+ "name": "Lumi",
+ "role": "Light researcher • axolotl",
+ "art": "layers.svg",
+ "model": {
+  "neck": 108,
+  "chest": 79,
+  "hip": 23,
+  "shoulder": 45,
+  "leg": [
+   55,
+   52
+  ],
+  "arm": [
+   52,
+   48
+  ],
+  "sole": 17,
+  "heel": 20,
+  "toe": 34
+ },
+ "views": {
+  "front": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "quarter": [
+   31,
+   0.94,
+   0.81,
+   0.82
+  ],
+  "side": [
+   89,
+   1,
+   0,
+   0.33
+  ]
+ },
+ "emotions": {
+  "neutral": [
+   "rest",
+   0,
+   0
+  ],
+  "curious": [
+   "doubt",
+   -5,
+   0.28
+  ],
+  "surprise": [
+   "O",
+   -10,
+   0
+  ],
+  "happy": [
+   "smile",
+   -3,
+   -0.08
+  ],
+  "joy": [
+   "delight",
+   -4,
+   -0.14
+  ],
+  "worried": [
+   "doubt",
+   -2,
+   -0.33
+  ]
+ },
+ "mouths": [
+  "rest",
+  "MBP",
+  "A",
+  "E",
+  "O",
+  "U",
+  "FV",
+  "smile",
+  "doubt",
+  "delight"
+ ],
+ "hands": [
+  "relaxed",
+  "point",
+  "open",
+  "grip"
+ ],
+ "poses": {
+  "idle": [
+   [
+    -69,
+    9,
+    175,
+    "relaxed"
+   ],
+   [
+    69,
+    9,
+    185,
+    "relaxed"
+   ]
+  ],
+  "present": [
+   [
+    -65,
+    -17,
+    145,
+    "grip"
+   ],
+   [
+    137,
+    -96,
+    62,
+    "open"
+   ]
+  ],
+  "idea": [
+   [
+    -56,
+    -17,
+    145,
+    "grip"
+   ],
+   [
+    115,
+    -139,
+    6,
+    "point"
+   ]
+  ],
+  "hello": [
+   [
+    -75,
+    6,
+    170,
+    "relaxed"
+   ],
+   [
+    124,
+    -131,
+    18,
+    "open"
+   ]
+  ]
+ }
+}

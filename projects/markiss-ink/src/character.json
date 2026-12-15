@@ -1,0 +1,6 @@
+{
+ "id":"markiss-ink","art":"layers.svg",
+ "model":{"neck":108,"chest":79,"hip":23,"shoulder":44,"leg":[55,52],"arm":[58,54]},
+ "views":{"front":[0,1,1,1],"quarter":[29,1,0.84,0.86]},
+ "poses":{"idle":[[-68,7,168,"relaxed"],[68,10,184,"relaxed"]]}
+}
