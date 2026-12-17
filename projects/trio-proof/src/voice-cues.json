@@ -1,0 +1,44 @@
+{
+  "vo0": {
+    "profile": "hook",
+    "emphasis": "test",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo1": {
+    "profile": "narration",
+    "emphasis": "torque",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo2": {
+    "profile": "suspense",
+    "emphasis": "one",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo3": {
+    "profile": "resolution",
+    "emphasis": "brakes",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo4": {
+    "profile": "warmth",
+    "emphasis": "traction",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo5": {
+    "profile": "narration",
+    "emphasis": "crumb",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo6": {
+    "profile": "resolution",
+    "emphasis": "Technically",
+    "pace": 0.97,
+    "lead": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "review": {
+    "modes": [
+      "wide",
+      "portrait"
+    ],
+    "max": 45
+  },
+  "proof": {
+    "modes": [
+      "wide"
+    ],
+    "min": 25,
+    "max": 30
+  },
+  "short": {
+    "modes": [
+      "portrait"
+    ],
+    "max": 45
+  },
+  "five": {
+    "modes": [
+      "wide"
+    ],
+    "min": 300,
+    "max": 300
+  }
+}

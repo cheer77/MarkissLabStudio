@@ -10,8 +10,8 @@ const root = path.resolve(import.meta.dirname, '../..');
 const projectArg=/^(?:projects|tests\/fixtures)\/[a-zA-Z0-9][a-zA-Z0-9_-]*$/;
 const initArg=/^projects\/[a-zA-Z0-9][a-zA-Z0-9_-]*$/;
 const usage = 'npm run lore -- init projects/<id> <' + presets.join('|') +
-  '> | plan|validate|check|render|publish projects/<id> | audio projects/<id> <locale> <new-basename>' +
-  ' | adventure projects/<id> validate|plan|check|render|score wide|portrait width fps [trial-name]' +
+  '> | plan|validate|check|render projects/<id> | publish projects/<id> [--keep-temporary] | audio projects/<id> <locale> <new-basename>' +
+  ' | adventure projects/<id> init|validate|plan|check|render|score|voice wide|portrait width fps [trial-name]' +
   ' | cels projects/<id> validate|plan|check|render [trial-name]';
 function safe(file) {
   if (fs.realpathSync(file) !== file) throw Error('Unexpected link: ' + file);
@@ -58,13 +58,9 @@ import {beforeFinal,stages} from './review.mjs'
 export async function main(args) {
   const [command, folder, name] = args;
   if(command==='adventure'){
-    if(!initArg.test(folder)||args.length!==(['render','score'].includes(name)?7:6))throw Error(usage);
-    if(name==='score'){
-      const {audioTrial}=await import('./adventure-audio.mjs');
-      return audioTrial(safe(root+'/'+folder),...args.slice(3));
-    }
-    const {adventure}=await import('./adventure.mjs');
-    return adventure(safe(root+'/'+folder),args.slice(2));
+    if(!initArg.test(folder))throw Error(usage);
+    const {dispatch}=await import('../../core/adventure/cli.mjs');
+    return dispatch(root+'/'+folder,args.slice(2),usage);
   }
   if(command==='cels'){
     if(!projectArg.test(folder)||args.length!==(name==='render'?4:3))throw Error('cels projects/<id> validate|plan|check|render [trial-name]');
@@ -95,7 +91,7 @@ export async function main(args) {
     if(fs.existsSync(out))throw Error('Output already exists: '+out);
     fs.copyFileSync(source,out);
     for(const f of fs.readdirSync(renderDir).filter(x=>/\.srt$|^youtube\.md$|\.(png|jpe?g)$/i.test(x)))fs.copyFileSync(renderDir+'/'+f,target+'/'+f);
-    fs.rmSync(temp,{recursive:true,force:true});
+    if(!args.includes('--keep-temporary'))fs.rmSync(temp,{recursive:true,force:true});
     return console.log(out);
   }
   if (!['init','validate','check','plan'].includes(command) ||

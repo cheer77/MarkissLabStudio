@@ -1,0 +1,6 @@
+{
+  "profile": "proof",
+  "story": "story.json",
+  "board": "board.json",
+  "stage": "scene.cjs"
+}

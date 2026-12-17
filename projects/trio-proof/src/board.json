@@ -1,0 +1,87 @@
+{
+  "shots": {
+    "dare": {
+      "focus": "Pip climbs aboard with the prize",
+      "change": "Kit objects. Markiss spots the key.",
+      "wide": [
+        537,
+        -157,
+        1.8
+      ]
+    },
+    "wind": {
+      "focus": "Paw on the brass key",
+      "change": "One turn too many",
+      "wide": [
+        601,
+        -152,
+        2.14
+      ]
+    },
+    "bolt": {
+      "focus": "Pip steals a head start",
+      "change": "The scientists give chase",
+      "wide": [
+        595,
+        -150,
+        1.52
+      ]
+    },
+    "jump": {
+      "focus": "Mind the cereal ring",
+      "change": "A second ring traps the wheel",
+      "wide": [
+        580,
+        -173,
+        1.61
+      ]
+    },
+    "catch": {
+      "focus": "Pip loses his seat",
+      "change": "Kit braces Markiss as he catches Pip",
+      "wide": [
+        542,
+        -149,
+        1.88
+      ]
+    },
+    "pull": {
+      "focus": "Three bodies against one spring",
+      "change": "The wheel pulls free",
+      "wide": [
+        583,
+        -130,
+        1.81
+      ]
+    },
+    "land": {
+      "focus": "Pip lands and the cookie keeps going",
+      "change": "Everyone looks up",
+      "wide": [
+        537,
+        -189,
+        1.65
+      ]
+    },
+    "crown": {
+      "focus": "The cookie lands on the scientist",
+      "change": "Self-satisfied pause",
+      "wide": [
+        520,
+        -180,
+        2.01
+      ]
+    },
+    "bite": {
+      "focus": "The mouse comes back for seconds",
+      "change": "The new hat has ears",
+      "wide": [
+        530,
+        -173,
+        1.85
+      ]
+    }
+  },
+  "art": [],
+  "events": []
+}

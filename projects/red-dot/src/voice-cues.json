@@ -1,0 +1,50 @@
+{
+  "vo0": {
+    "profile": "hook",
+    "emphasis": "cats",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo1": {
+    "profile": "narration",
+    "emphasis": "two",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo2": {
+    "profile": "resolution",
+    "emphasis": "education",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo3": {
+    "profile": "narration",
+    "emphasis": "turn",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo4": {
+    "profile": "suspense",
+    "emphasis": "scientist",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo5": {
+    "profile": "warmth",
+    "emphasis": "mirror",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo6": {
+    "profile": "narration",
+    "emphasis": "solved",
+    "pace": 0.97,
+    "lead": 0
+  },
+  "vo7": {
+    "profile": "resolution",
+    "emphasis": "standby",
+    "pace": 0.97,
+    "lead": 0
+  }
+}

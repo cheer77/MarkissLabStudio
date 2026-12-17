@@ -1,0 +1,6 @@
+{
+  "stage": "scene.cjs",
+  "story": "story.json",
+  "board": "board.json",
+  "profile": "review"
+}
