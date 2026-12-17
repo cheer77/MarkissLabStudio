@@ -1,0 +1,173 @@
+{
+  "voice": "am_fenrir",
+  "duration": 10.682354166666666,
+  "lufs": "-17.04",
+  "peak": "-2.29",
+  "startup": 0.9679543329402804,
+  "inference": 2.9194687495473772,
+  "elapsed": 5.158476124983281,
+  "peakMiB": 1578.125,
+  "lines": [
+    {
+      "text": "Your city just froze solid. Then you hear it.",
+      "start": 0.0,
+      "end": 2.2560208333333334,
+      "frame": 0,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "Your",
+          "start": 0.07501977177720032
+        },
+        {
+          "word": "city",
+          "start": 0.2783866229804542
+        },
+        {
+          "word": "just",
+          "start": 0.5721387413851542
+        },
+        {
+          "word": "froze",
+          "start": 0.8206982261891311
+        },
+        {
+          "word": "solid.",
+          "start": 1.1144503445938312
+        },
+        {
+          "word": "Then",
+          "start": 1.6341656310021466
+        },
+        {
+          "word": "you",
+          "start": 1.769743531804316
+        },
+        {
+          "word": "hear",
+          "start": 1.8827251158061236
+        },
+        {
+          "word": "it.",
+          "start": 2.0860919670093776
+        }
+      ]
+    },
+    {
+      "text": "A heartbeat. Inside a mailbox.",
+      "start": 2.6060208333333335,
+      "end": 4.4679166666666665,
+      "frame": 78,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "A",
+          "start": 2.7073737699095437
+        },
+        {
+          "word": "heartbeat.",
+          "start": 2.8012190815541826
+        },
+        {
+          "word": "Inside",
+          "start": 3.364290951422017
+        },
+        {
+          "word": "a",
+          "start": 3.739672198000574
+        },
+        {
+          "word": "mailbox.",
+          "start": 3.810056181734053
+        }
+      ]
+    },
+    {
+      "text": "You sprint across the canal.",
+      "start": 4.817916666666667,
+      "end": 6.186958333333333,
+      "frame": 145,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "You",
+          "start": 4.892936438443868
+        },
+        {
+          "word": "sprint",
+          "start": 5.028514339246037
+        },
+        {
+          "word": "across",
+          "start": 5.277073824050014
+        },
+        {
+          "word": "the",
+          "start": 5.5934222592550755
+        },
+        {
+          "word": "canal.",
+          "start": 5.683807526456521
+        }
+      ]
+    },
+    {
+      "text": "You pull the door open.",
+      "start": 6.536958333333334,
+      "end": 7.755625,
+      "frame": 196,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "You",
+          "start": 6.6159808658626895
+        },
+        {
+          "word": "pull",
+          "start": 6.734990704009309
+        },
+        {
+          "word": "the",
+          "start": 6.949208412673226
+        },
+        {
+          "word": "door",
+          "start": 7.044416283190522
+        },
+        {
+          "word": "open.",
+          "start": 7.282435959483762
+        }
+      ]
+    },
+    {
+      "text": "Congratulations. You're a radiator now.",
+      "start": 8.105625,
+      "end": 10.332354166666667,
+      "frame": 243,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "Congratulations.",
+          "start": 8.161165039101464
+        },
+        {
+          "word": "You're",
+          "start": 9.262389952320152
+        },
+        {
+          "word": "a",
+          "start": 9.406027984479113
+        },
+        {
+          "word": "radiator",
+          "start": 9.501786672585085
+        },
+        {
+          "word": "now.",
+          "start": 10.004519785141444
+        }
+      ]
+    }
+  ]
+}

@@ -10,9 +10,11 @@ __pycache__/
 *.pt
 *.pth
 /results/
+/temporary/
 /reports/
 /projects/phase0-local-test/
 /projects/*/work/*
+/tests/fixtures/*/work/*
 !/projects/markiss-lab-001-gravity/work/index.html
 /projects/*/render/
 projects/*/audio/*.wav

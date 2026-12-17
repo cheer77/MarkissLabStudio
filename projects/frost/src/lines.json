@@ -1,0 +1,87 @@
+[
+  {
+    "text": "On day thirty, the last light in the city goes out.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "Then something knocks beneath your boots.",
+    "delivery": "curious",
+    "pause": 0.29
+  },
+  {
+    "text": "A month ago, the harbor froze in a single night.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "The last ferry left without you.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "You moved into the clock tower with twelve cans of soup.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "Eleven, actually. One was peaches.",
+    "delivery": "comic",
+    "pause": 0.29
+  },
+  {
+    "text": "Every evening, you flashed your lantern across the river.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "Three short flashes. Three long ones. Three short.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "Nobody answered.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "On day twenty-nine, you saw a spark under the ice.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "You ran. The river cracked. You dropped the lantern.",
+    "delivery": "excited",
+    "pause": 0.29
+  },
+  {
+    "text": "And now, those knocks.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "You brush away the snow.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "You're standing on the glass roof of the station.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "Down below, a hundred people are waving.",
+    "delivery": "bright",
+    "pause": 0.29
+  },
+  {
+    "text": "They've been trying to tell you something for a month.",
+    "delivery": "plain",
+    "pause": 0.29
+  },
+  {
+    "text": "The last train's been waiting for you.",
+    "delivery": "plain",
+    "pause": 0.29
+  }
+]

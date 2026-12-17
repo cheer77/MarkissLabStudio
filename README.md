@@ -1,17 +1,28 @@
 # MarkissLabStudio
 
-Локальная студия познавательных мультфильмов Markiss Lab. [Правила](AGENTS.md) · [Архитектура](ARCHITECTURE.md) · [Skill](.agents/skills/markiss-lab-cartoon/SKILL.md) · [Пресет](presets/markiss-lab-cartoon-v1/STYLE.md).
+Локальная студия оригинальных сюжетных 2D-роликов Markiss Lab.
 
-## Новый вертикальный выпуск
+Новый production-стандарт:
 
-Работай из корня. Выбери свободное имя вместо lab-01. После init заполни script.md английскими репликами, настрой config.json и добавь рисунки при необходимости. После plan проверь storyboard.json и ручные позы. После check просмотри review-листы, timeline.json и mix.wav, проверь метки локальным Whisper. Команду render запускай только для выпуска с новым именем результата.
+- longform: 9–11 минут, 16:9, английская озвучка `am_fenrir`;
+- Shorts: до 45 секунд, вертикальный формат, английская озвучка `am_fenrir`;
+- единственный production-движок — Lore;
+- промежуточные материалы хранятся в `temporary/<video-id>/`, публикация — в `results/<safe-youtube-title>/`.
+
+## Основной цикл
 
 ```sh
-npm run markiss -- init projects/lab-01
-npm run markiss -- plan projects/lab-01
-npm run markiss -- check projects/lab-01
-npm run markiss -- render projects/lab-01
+npm run lore -- init projects/<id> lore-longform-v1
+npm run lore -- validate projects/<id>
+npm run lore -- plan projects/<id>
+npm run lore -- check projects/<id>
+npm run lore -- render projects/<id>
+npm run lore -- publish projects/<id>
 ```
 
-Готовые MP4 находятся в results/. Для восстановления на другой машине потребуются локальные зависимости, Chromium, [голосовое окружение и модели](tools/markiss-voice/README.md). Git не заменяет резервные копии исключённых материалов. Архивный [Gravity](projects/markiss-lab-001-gravity/CATALOG.md) имеет собственную сборку.
+Для Shorts выберите `lore-shorts-v1`. Для структурного preview используйте `lore-preview-v1`.
+
+Исходники проекта находятся в `projects/<id>/src`, `images` и `audio`. Lore-рендер использует локальный Chromium, Sharp, GSAP, Kokoro `am_fenrir` и независимую Whisper-проверку.
+
+Регрессия запускается командой `npm run test:lore`.
 

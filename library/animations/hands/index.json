@@ -1,0 +1,92 @@
+{
+  "relaxed": {
+    "sheet": "gestures.png",
+    "crop": [
+      0,
+      0,
+      320,
+      434
+    ]
+  },
+  "open": {
+    "sheet": "gestures.png",
+    "crop": [
+      320,
+      0,
+      670,
+      434
+    ]
+  },
+  "fist": {
+    "sheet": "gestures.png",
+    "crop": [
+      684,
+      0,
+      991,
+      434
+    ]
+  },
+  "grasp": {
+    "sheet": "gestures.png",
+    "crop": [
+      990,
+      0,
+      1408,
+      434
+    ]
+  },
+  "hold": {
+    "sheet": "gestures.png",
+    "crop": [
+      1408,
+      0,
+      1774,
+      434
+    ]
+  },
+  "release": {
+    "sheet": "gestures.png",
+    "crop": [
+      0,
+      442,
+      314,
+      887
+    ]
+  },
+  "point": {
+    "sheet": "gestures.png",
+    "crop": [
+      314,
+      442,
+      704,
+      887
+    ]
+  },
+  "greet": {
+    "sheet": "gestures.png",
+    "crop": [
+      704,
+      442,
+      1010,
+      887
+    ]
+  },
+  "brace": {
+    "sheet": "support.png",
+    "crop": [
+      0,
+      0,
+      887,
+      887
+    ]
+  },
+  "two": {
+    "sheet": "gestures.png",
+    "crop": [
+      1378,
+      442,
+      1774,
+      887
+    ]
+  }
+}

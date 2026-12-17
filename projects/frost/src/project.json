@@ -1,0 +1,532 @@
+{
+  "presetId": "lore-survival-v1",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "sampleRate": 48000,
+  "schemaVersion": 1,
+  "seed": 42,
+  "characters": [
+    {
+      "id": "kit",
+      "name": "Kit",
+      "design": "Poppy parka, saffron scarf",
+      "assets": []
+    }
+  ],
+  "assets": [],
+  "sounds": [],
+  "tracks": [
+    {
+      "locale": "en",
+      "voice": "am_fenrir",
+      "lines": [],
+      "subtitles": []
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ice",
+      "title": "Below",
+      "in": 0,
+      "out": 1620,
+      "scenes": [
+        {
+          "id": "s0",
+          "frames": 120,
+          "shots": [
+            {
+              "id": "p0",
+              "in": 0,
+              "out": 120,
+              "action": "On day thirty, the last light in the city goes out.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "frames": 90,
+          "shots": [
+            {
+              "id": "p1",
+              "in": 0,
+              "out": 90,
+              "action": "Then something knocks beneath your boots.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "frames": 99,
+          "shots": [
+            {
+              "id": "p2",
+              "in": 0,
+              "out": 99,
+              "action": "A month ago, the harbor froze in a single night.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "frames": 69,
+          "shots": [
+            {
+              "id": "p3",
+              "in": 0,
+              "out": 69,
+              "action": "The last ferry left without you.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s4",
+          "frames": 102,
+          "shots": [
+            {
+              "id": "p4",
+              "in": 0,
+              "out": 102,
+              "action": "You moved into the clock tower with twelve cans of soup.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s5",
+          "frames": 90,
+          "shots": [
+            {
+              "id": "p5",
+              "in": 0,
+              "out": 90,
+              "action": "Eleven, actually. One was peaches.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s6",
+          "frames": 105,
+          "shots": [
+            {
+              "id": "p6",
+              "in": 0,
+              "out": 105,
+              "action": "Every evening, you flashed your lantern across the river.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s7",
+          "frames": 105,
+          "shots": [
+            {
+              "id": "p7",
+              "in": 0,
+              "out": 105,
+              "action": "Three short flashes. Three long ones. Three short.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s8",
+          "frames": 75,
+          "shots": [
+            {
+              "id": "p8",
+              "in": 0,
+              "out": 75,
+              "action": "Nobody answered.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s9",
+          "frames": 105,
+          "shots": [
+            {
+              "id": "p9",
+              "in": 0,
+              "out": 105,
+              "action": "On day twenty-nine, you saw a spark under the ice.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "frames": 120,
+          "shots": [
+            {
+              "id": "p10",
+              "in": 0,
+              "out": 120,
+              "action": "You ran. The river cracked. You dropped the lantern.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "frames": 66,
+          "shots": [
+            {
+              "id": "p11",
+              "in": 0,
+              "out": 66,
+              "action": "And now, those knocks.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "frames": 69,
+          "shots": [
+            {
+              "id": "p12",
+              "in": 0,
+              "out": 69,
+              "action": "You brush away the snow.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s13",
+          "frames": 105,
+          "shots": [
+            {
+              "id": "p13",
+              "in": 0,
+              "out": 105,
+              "action": "You're standing on the glass roof of the station.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "frames": 90,
+          "shots": [
+            {
+              "id": "p14",
+              "in": 0,
+              "out": 90,
+              "action": "Down below, a hundred people are waving.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s15",
+          "frames": 90,
+          "shots": [
+            {
+              "id": "p15",
+              "in": 0,
+              "out": 90,
+              "action": "They've been trying to tell you something for a month.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        },
+        {
+          "id": "s16",
+          "frames": 120,
+          "shots": [
+            {
+              "id": "p16",
+              "in": 0,
+              "out": 120,
+              "action": "The last train's been waiting for you.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "script": [
+    {
+      "id": "l0",
+      "scene": "s0",
+      "text": "On day thirty, the last light in the city goes out.",
+      "inSample": 24000,
+      "outSample": 192000
+    },
+    {
+      "id": "l1",
+      "scene": "s1",
+      "text": "Then something knocks beneath your boots.",
+      "inSample": 0,
+      "outSample": 144000
+    },
+    {
+      "id": "l2",
+      "scene": "s2",
+      "text": "A month ago, the harbor froze in a single night.",
+      "inSample": 0,
+      "outSample": 158400
+    },
+    {
+      "id": "l3",
+      "scene": "s3",
+      "text": "The last ferry left without you.",
+      "inSample": 0,
+      "outSample": 110400
+    },
+    {
+      "id": "l4",
+      "scene": "s4",
+      "text": "You moved into the clock tower with twelve cans of soup.",
+      "inSample": 0,
+      "outSample": 163200
+    },
+    {
+      "id": "l5",
+      "scene": "s5",
+      "text": "Eleven, actually. One was peaches.",
+      "inSample": 0,
+      "outSample": 144000
+    },
+    {
+      "id": "l6",
+      "scene": "s6",
+      "text": "Every evening, you flashed your lantern across the river.",
+      "inSample": 0,
+      "outSample": 168000
+    },
+    {
+      "id": "l7",
+      "scene": "s7",
+      "text": "Three short flashes. Three long ones. Three short.",
+      "inSample": 0,
+      "outSample": 168000
+    },
+    {
+      "id": "l8",
+      "scene": "s8",
+      "text": "Nobody answered.",
+      "inSample": 0,
+      "outSample": 120000
+    },
+    {
+      "id": "l9",
+      "scene": "s9",
+      "text": "On day twenty-nine, you saw a spark under the ice.",
+      "inSample": 0,
+      "outSample": 168000
+    },
+    {
+      "id": "l10",
+      "scene": "s10",
+      "text": "You ran. The river cracked. You dropped the lantern.",
+      "inSample": 0,
+      "outSample": 192000
+    },
+    {
+      "id": "l11",
+      "scene": "s11",
+      "text": "And now, those knocks.",
+      "inSample": 0,
+      "outSample": 105600
+    },
+    {
+      "id": "l12",
+      "scene": "s12",
+      "text": "You brush away the snow.",
+      "inSample": 0,
+      "outSample": 110400
+    },
+    {
+      "id": "l13",
+      "scene": "s13",
+      "text": "You're standing on the glass roof of the station.",
+      "inSample": 0,
+      "outSample": 168000
+    },
+    {
+      "id": "l14",
+      "scene": "s14",
+      "text": "Down below, a hundred people are waving.",
+      "inSample": 0,
+      "outSample": 144000
+    },
+    {
+      "id": "l15",
+      "scene": "s15",
+      "text": "They've been trying to tell you something for a month.",
+      "inSample": 0,
+      "outSample": 144000
+    },
+    {
+      "id": "l16",
+      "scene": "s16",
+      "text": "The last train's been waiting for you.",
+      "inSample": 0,
+      "outSample": 192000
+    }
+  ]
+}

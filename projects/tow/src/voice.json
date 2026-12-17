@@ -1,0 +1,67 @@
+[
+  {
+    "text": "That's your last lifeboat. And it's leaving without you.",
+    "delivery": "excited",
+    "pause": 0.35
+  },
+  {
+    "text": "Six hours ago, this was a street.",
+    "delivery": "plain",
+    "pause": 0.35
+  },
+  {
+    "text": "Now you're down to three dry steps.",
+    "delivery": "excited",
+    "pause": 0.35
+  },
+  {
+    "text": "You wave. You scream. Nothing.",
+    "delivery": "excited",
+    "pause": 0.35
+  },
+  {
+    "text": "Then you hear a whistle behind you.",
+    "delivery": "curious",
+    "pause": 0.35
+  },
+  {
+    "text": "There's a dog on the next roof. With a rope.",
+    "delivery": "curious",
+    "pause": 0.35
+  },
+  {
+    "text": "He drops it in the water.",
+    "delivery": "plain",
+    "pause": 0.35
+  },
+  {
+    "text": "Great. Even the dog's given up.",
+    "delivery": "comic",
+    "pause": 0.35
+  },
+  {
+    "text": "Wait. He's pulling something.",
+    "delivery": "excited",
+    "pause": 0.35
+  },
+  {
+    "text": "You catch the line. You haul yourself aboard.",
+    "delivery": "excited",
+    "pause": 0.35
+  },
+  {
+    "text": "Turns out, that wasn't a lifeboat.",
+    "delivery": "curious",
+    "pause": 0.35
+  },
+  {
+    "text": "It was a tow truck.",
+    "delivery": "comic",
+    "pause": 0.35
+  },
+  {
+    "text": "And your driver takes payment in sandwiches.",
+    "delivery": "comic",
+    "pause": 0.35
+  }
+]

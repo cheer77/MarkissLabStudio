@@ -1,0 +1,477 @@
+{
+  "voice": "am_fenrir",
+  "duration": 27.300729166666667,
+  "lufs": "-17.07",
+  "peak": "-2.22",
+  "startup": 0.9914161248598248,
+  "inference": 6.391358916880563,
+  "elapsed": 9.84700758382678,
+  "peakMiB": 1592.296875,
+  "lines": [
+    {
+      "text": "That's your last lifeboat. And it's leaving without you.",
+      "start": 0.0,
+      "end": 2.6031041666666668,
+      "frame": 0,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "That's",
+          "start": 0.07501977177720032
+        },
+        {
+          "word": "your",
+          "start": 0.32357925658117725
+        },
+        {
+          "word": "last",
+          "start": 0.48175347418370806
+        },
+        {
+          "word": "lifeboat.",
+          "start": 0.7755055925884081
+        },
+        {
+          "word": "And",
+          "start": 1.4307987797988928
+        },
+        {
+          "word": "it's",
+          "start": 1.521184047000339
+        },
+        {
+          "word": "leaving",
+          "start": 1.7019545814032313
+        },
+        {
+          "word": "without",
+          "start": 1.9731103830075698
+        },
+        {
+          "word": "you.",
+          "start": 2.3346514518133543
+        }
+      ]
+    },
+    {
+      "text": "Six hours ago, this was a street.",
+      "start": 2.953104166666667,
+      "end": 4.618625,
+      "frame": 89,
+      "method": "encoder+phoneme-match",
+      "words": [
+        {
+          "word": "Six",
+          "start": 3.0321266991960227
+        },
+        {
+          "word": "hours",
+          "start": 3.270146375489263
+        },
+        {
+          "word": "ago,",
+          "start": 3.508166051782503
+        },
+        {
+          "word": "this",
+          "start": 3.7937896633343913
+        },
+        {
+          "word": "was",
+          "start": 3.96040343673966
+        },
+        {
+          "word": "a",
+          "start": 4.103215242515604
+        },
+        {
+          "word": "street.",
+          "start": 4.1984231130328995
+        }
+      ]
+    },
+    {
+      "text": "Now you're down to three dry steps.",
+      "start": 4.968625,
+      "end": 6.626895833333333,
+      "frame": 149,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "Now",
+          "start": 5.043644771777201
+        },
+        {
+          "word": "you're",
+          "start": 5.224415306180093
+        },
+        {
+          "word": "down",
+          "start": 5.337396890181901
+        },
+        {
+          "word": "to",
+          "start": 5.563360058185516
+        },
+        {
+          "word": "three",
+          "start": 5.698937958987686
+        },
+        {
+          "word": "dry",
+          "start": 5.902304810190939
+        },
+        {
+          "word": "steps.",
+          "start": 6.196056928595639
+        }
+      ]
+    },
+    {
+      "text": "You wave. You scream. Nothing.",
+      "start": 6.976895833333334,
+      "end": 8.442354166666666,
+      "frame": 209,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "You",
+          "start": 7.051915605110534
+        },
+        {
+          "word": "wave.",
+          "start": 7.164897189112342
+        },
+        {
+          "word": "You",
+          "start": 7.4812456243174035
+        },
+        {
+          "word": "scream.",
+          "start": 7.594227208319211
+        },
+        {
+          "word": "Nothing.",
+          "start": 7.978364593925358
+        }
+      ]
+    },
+    {
+      "text": "Then you hear a whistle behind you.",
+      "start": 8.792354166666666,
+      "end": 10.373979166666667,
+      "frame": 264,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "Then",
+          "start": 8.850225442180859
+        },
+        {
+          "word": "you",
+          "start": 8.967532081736659
+        },
+        {
+          "word": "hear",
+          "start": 9.084838721292458
+        },
+        {
+          "word": "a",
+          "start": 9.249068016670575
+        },
+        {
+          "word": "whistle",
+          "start": 9.366374656226375
+        },
+        {
+          "word": "behind",
+          "start": 9.718294574893772
+        },
+        {
+          "word": "you.",
+          "start": 10.140598477294647
+        }
+      ]
+    },
+    {
+      "text": "There's a dog on the next roof. With a rope.",
+      "start": 10.723979166666666,
+      "end": 13.086395833333333,
+      "frame": 322,
+      "method": "encoder+phoneme-match",
+      "words": [
+        {
+          "word": "There's",
+          "start": 10.801870775331716
+        },
+        {
+          "word": "a",
+          "start": 10.989561398620994
+        },
+        {
+          "word": "dog",
+          "start": 11.153790693999113
+        },
+        {
+          "word": "on",
+          "start": 11.45878795684419
+        },
+        {
+          "word": "the",
+          "start": 11.599555924311149
+        },
+        {
+          "word": "next",
+          "start": 11.693401235955788
+        },
+        {
+          "word": "roof.",
+          "start": 11.998398498800865
+        },
+        {
+          "word": "With",
+          "start": 12.444163729112901
+        },
+        {
+          "word": "a",
+          "start": 12.561470368668699
+        },
+        {
+          "word": "rope.",
+          "start": 12.678777008224499
+        }
+      ]
+    },
+    {
+      "text": "He drops it in the water.",
+      "start": 13.436395833333334,
+      "end": 14.7363125,
+      "frame": 403,
+      "method": "encoder+phoneme-match",
+      "words": [
+        {
+          "word": "He",
+          "start": 13.51541836586269
+        },
+        {
+          "word": "drops",
+          "start": 13.658230171638634
+        },
+        {
+          "word": "it",
+          "start": 14.015259686078494
+        },
+        {
+          "word": "in",
+          "start": 14.062863621337142
+        },
+        {
+          "word": "the",
+          "start": 14.158071491854438
+        },
+        {
+          "word": "water.",
+          "start": 14.253279362371735
+        }
+      ]
+    },
+    {
+      "text": "Great. Even the dog's given up.",
+      "start": 15.0863125,
+      "end": 16.761458333333334,
+      "frame": 453,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "Great.",
+          "start": 15.165792211127958
+        },
+        {
+          "word": "Even",
+          "start": 15.572766635578343
+        },
+        {
+          "word": "the",
+          "start": 15.788223683816781
+        },
+        {
+          "word": "dog's",
+          "start": 15.883982371922755
+        },
+        {
+          "word": "given",
+          "start": 16.243077452320154
+        },
+        {
+          "word": "up.",
+          "start": 16.50641384461158
+        }
+      ]
+    },
+    {
+      "text": "Wait. He's pulling something.",
+      "start": 17.111458333333335,
+      "end": 18.422666666666668,
+      "frame": 513,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "Wait.",
+          "start": 17.186478105110535
+        },
+        {
+          "word": "He's",
+          "start": 17.457633906714875
+        },
+        {
+          "word": "pulling",
+          "start": 17.638404441117768
+        },
+        {
+          "word": "something.",
+          "start": 17.932156559522465
+        }
+      ]
+    },
+    {
+      "text": "You catch the line. You haul yourself aboard.",
+      "start": 18.772666666666666,
+      "end": 20.970854166666665,
+      "frame": 563,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "You",
+          "start": 18.847686438443866
+        },
+        {
+          "word": "catch",
+          "start": 18.960668022445674
+        },
+        {
+          "word": "the",
+          "start": 19.254420140850375
+        },
+        {
+          "word": "line.",
+          "start": 19.34480540805182
+        },
+        {
+          "word": "You",
+          "start": 19.77413542725869
+        },
+        {
+          "word": "haul",
+          "start": 19.887117011260496
+        },
+        {
+          "word": "yourself",
+          "start": 20.09048386246375
+        },
+        {
+          "word": "aboard.",
+          "start": 20.497217564870258
+        }
+      ]
+    },
+    {
+      "text": "Turns out, that wasn't a lifeboat.",
+      "start": 21.320854166666667,
+      "end": 23.0025625,
+      "frame": 640,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "Turns",
+          "start": 21.39874577533172
+        },
+        {
+          "word": "out,",
+          "start": 21.703743038176793
+        },
+        {
+          "word": "that",
+          "start": 21.91489498937723
+        },
+        {
+          "word": "wasn't",
+          "start": 22.10258561266651
+        },
+        {
+          "word": "a",
+          "start": 22.337198891778108
+        },
+        {
+          "word": "lifeboat.",
+          "start": 22.407582875511586
+        }
+      ]
+    },
+    {
+      "text": "It was a tow truck.",
+      "start": 23.3525625,
+      "end": 24.374,
+      "frame": 701,
+      "method": "encoder+phoneme-match",
+      "words": [
+        {
+          "word": "It",
+          "start": 23.43204221112796
+        },
+        {
+          "word": "was",
+          "start": 23.503861227207437
+        },
+        {
+          "word": "a",
+          "start": 23.623559587339905
+        },
+        {
+          "word": "tow",
+          "start": 23.71931827544588
+        },
+        {
+          "word": "truck.",
+          "start": 23.95871499571081
+        }
+      ]
+    },
+    {
+      "text": "And your driver takes payment in sandwiches.",
+      "start": 24.724,
+      "end": 26.950729166666665,
+      "frame": 742,
+      "method": "encoder",
+      "words": [
+        {
+          "word": "And",
+          "start": 24.80347971112796
+        },
+        {
+          "word": "your",
+          "start": 24.89923839923393
+        },
+        {
+          "word": "driver",
+          "start": 25.018936759366397
+        },
+        {
+          "word": "takes",
+          "start": 25.425911183816783
+        },
+        {
+          "word": "payment",
+          "start": 25.7131872481347
+        },
+        {
+          "word": "in",
+          "start": 26.0722823285321
+        },
+        {
+          "word": "sandwiches.",
+          "start": 26.23986003271755
+        }
+      ]
+    }
+  ]
+}

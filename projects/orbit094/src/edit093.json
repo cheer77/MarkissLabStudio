@@ -1,0 +1,794 @@
+{
+  "fps": 30,
+  "frames": 300,
+  "pack": "master",
+  "cast": {
+    "botanist": {
+      "model": "bbase",
+      "active": "near finger",
+      "anchor": "far hand on raised knee",
+      "identity": "Curly puff, gold glasses, leaf sleeve, orange sneakers and coral collar",
+      "style": "Ink, warm edge light, two-tone shadows"
+    }
+  },
+  "poses": {
+    "p00": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "base",
+      "action": "reach",
+      "emotion": "curiosity",
+      "role": "base",
+      "contacts": []
+    },
+    "p01": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bmid0",
+      "action": "reach",
+      "emotion": "curiosity",
+      "role": "between",
+      "contacts": []
+    },
+    "f0": {
+      "owner": "botanist",
+      "view": "portrait-right",
+      "source": "bsight",
+      "action": "look",
+      "emotion": "doubt",
+      "role": "key",
+      "contacts": []
+    },
+    "f2": {
+      "owner": "botanist",
+      "view": "portrait-right",
+      "source": "bsight",
+      "action": "look",
+      "emotion": "blink",
+      "role": "key",
+      "contacts": []
+    },
+    "f1": {
+      "owner": "botanist",
+      "view": "portrait-right",
+      "source": "bsight",
+      "action": "look",
+      "emotion": "curiosity",
+      "role": "key",
+      "contacts": []
+    },
+    "d0": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "breach",
+      "action": "reach",
+      "emotion": "curiosity",
+      "role": "between",
+      "contacts": []
+    },
+    "d1": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "breach",
+      "action": "reach",
+      "emotion": "curiosity",
+      "role": "between",
+      "contacts": []
+    },
+    "d2": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "breach",
+      "action": "reach",
+      "emotion": "curiosity",
+      "role": "between",
+      "contacts": []
+    },
+    "p02": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bcorrect",
+      "action": "reach",
+      "emotion": "curiosity",
+      "role": "key",
+      "contacts": []
+    },
+    "p03": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bmid0",
+      "action": "reach",
+      "emotion": "curiosity",
+      "role": "between",
+      "contacts": []
+    },
+    "d3": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "breach",
+      "action": "reach",
+      "emotion": "curiosity",
+      "role": "between",
+      "contacts": []
+    },
+    "p04": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bmid0",
+      "action": "reach",
+      "emotion": "curiosity",
+      "role": "between",
+      "contacts": []
+    },
+    "p05": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bcorrect",
+      "action": "touch",
+      "emotion": "suspense",
+      "role": "key",
+      "contacts": [
+        {
+          "feature": "near finger",
+          "object": "bud",
+          "point": [
+            303,
+            193
+          ],
+          "target": [
+            305,
+            195
+          ],
+          "tolerance": 6
+        }
+      ]
+    },
+    "p06": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bmid0",
+      "action": "touch",
+      "emotion": "suspense",
+      "role": "between",
+      "contacts": [
+        {
+          "feature": "near finger",
+          "object": "bud",
+          "point": [
+            303,
+            193
+          ],
+          "target": [
+            305,
+            195
+          ],
+          "tolerance": 6
+        }
+      ]
+    },
+    "x0": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bbloom",
+      "action": "bloom",
+      "emotion": "surprise",
+      "role": "between",
+      "contacts": [
+        {
+          "feature": "near finger",
+          "object": "bud",
+          "point": [
+            303,
+            193
+          ],
+          "target": [
+            305,
+            195
+          ],
+          "tolerance": 6
+        }
+      ]
+    },
+    "x1": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bbloom",
+      "action": "bloom",
+      "emotion": "surprise",
+      "role": "between",
+      "contacts": []
+    },
+    "p07": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bmid1",
+      "action": "recoil",
+      "emotion": "surprise",
+      "role": "between",
+      "contacts": []
+    },
+    "x2": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bbloom",
+      "action": "bloom",
+      "emotion": "surprise",
+      "role": "between",
+      "contacts": []
+    },
+    "x3": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bbloom",
+      "action": "bloom",
+      "emotion": "surprise",
+      "role": "between",
+      "contacts": []
+    },
+    "p08": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bcorrect",
+      "action": "recoil",
+      "emotion": "surprise",
+      "role": "key",
+      "contacts": []
+    },
+    "p09": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bmid1",
+      "action": "recoil",
+      "emotion": "surprise",
+      "role": "between",
+      "contacts": []
+    },
+    "f3": {
+      "owner": "botanist",
+      "view": "portrait-right",
+      "source": "bsight",
+      "action": "look",
+      "emotion": "awe",
+      "role": "key",
+      "contacts": []
+    },
+    "f4": {
+      "owner": "botanist",
+      "view": "portrait-right",
+      "source": "bsight",
+      "action": "look",
+      "emotion": "wonder",
+      "role": "key",
+      "contacts": []
+    },
+    "f5": {
+      "owner": "botanist",
+      "view": "portrait-right",
+      "source": "bsight",
+      "action": "look",
+      "emotion": "laugh",
+      "role": "key",
+      "contacts": []
+    },
+    "p10": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bmid1",
+      "action": "release",
+      "emotion": "joy",
+      "role": "between",
+      "contacts": []
+    },
+    "p11": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bcorrect",
+      "action": "release",
+      "emotion": "joy",
+      "role": "key",
+      "contacts": []
+    },
+    "p12": {
+      "owner": "botanist",
+      "view": "full-right",
+      "source": "bmid1",
+      "action": "release",
+      "emotion": "joy",
+      "role": "between",
+      "contacts": []
+    }
+  },
+  "shots": [
+    {
+      "intent": "Orbit",
+      "camera": [
+        1,
+        1.08,
+        1080,
+        505
+      ],
+      "tracks": [
+        {
+          "owner": "botanist",
+          "view": "full-right",
+          "place": [
+            375,
+            -43,
+            1220
+          ],
+          "exposures": [
+            [
+              "p00",
+              30
+            ],
+            [
+              "p01",
+              10
+            ]
+          ],
+          "shadows": [
+            [
+              954.5,
+              965.8461538461538,
+              488
+            ]
+          ]
+        }
+      ],
+      "frames": 40,
+      "background": "bbg",
+      "air": [
+        [
+          50,
+          45,
+          1770,
+          930,
+          39
+        ]
+      ]
+    },
+    {
+      "intent": "Doubt",
+      "camera": [
+        1,
+        1.07,
+        959,
+        544
+      ],
+      "tracks": [
+        {
+          "owner": "botanist",
+          "view": "portrait-right",
+          "place": [
+            -60,
+            -80,
+            1340
+          ],
+          "exposures": [
+            [
+              "f0",
+              13
+            ],
+            [
+              "f2",
+              3
+            ],
+            [
+              "f1",
+              16
+            ]
+          ]
+        }
+      ],
+      "frames": 32,
+      "background": "bbg",
+      "air": [
+        [
+          50,
+          45,
+          1770,
+          930,
+          39
+        ]
+      ]
+    },
+    {
+      "intent": "Consider",
+      "camera": [
+        1,
+        1.08,
+        1000,
+        470
+      ],
+      "tracks": [
+        {
+          "owner": "botanist",
+          "view": "full-right",
+          "place": [
+            -60,
+            -95,
+            1870
+          ],
+          "exposures": [
+            [
+              "p01",
+              4
+            ],
+            [
+              "d0",
+              4
+            ],
+            [
+              "d1",
+              5
+            ],
+            [
+              "d2",
+              5
+            ],
+            [
+              "p02",
+              5
+            ],
+            [
+              "p03",
+              6
+            ],
+            [
+              "d3",
+              5
+            ]
+          ],
+          "shadows": [
+            [
+              828.25,
+              1451.3461538461538,
+              748
+            ]
+          ]
+        }
+      ],
+      "frames": 34,
+      "background": "bbg",
+      "air": [
+        [
+          50,
+          45,
+          1770,
+          930,
+          39
+        ]
+      ]
+    },
+    {
+      "intent": "Flinch",
+      "camera": [
+        1.1,
+        1.17,
+        910,
+        559
+      ],
+      "tracks": [
+        {
+          "owner": "botanist",
+          "view": "portrait-right",
+          "place": [
+            -60,
+            -80,
+            1340
+          ],
+          "exposures": [
+            [
+              "f1",
+              9
+            ],
+            [
+              "f2",
+              3
+            ],
+            [
+              "f1",
+              8
+            ]
+          ]
+        }
+      ],
+      "frames": 20,
+      "background": "bbg",
+      "air": [
+        [
+          50,
+          45,
+          1770,
+          930,
+          39
+        ]
+      ]
+    },
+    {
+      "intent": "Touch",
+      "camera": [
+        1,
+        1.08,
+        956,
+        519
+      ],
+      "tracks": [
+        {
+          "owner": "botanist",
+          "view": "full-right",
+          "place": [
+            -1110,
+            -738,
+            3480
+          ],
+          "exposures": [
+            [
+              "p03",
+              9
+            ],
+            [
+              "d3",
+              6
+            ],
+            [
+              "p04",
+              3
+            ],
+            [
+              "p05",
+              4
+            ],
+            [
+              "p06",
+              3
+            ],
+            [
+              "x0",
+              4
+            ],
+            [
+              "x1",
+              3
+            ]
+          ],
+          "shadows": [
+            [
+              543,
+              2139.6923076923076,
+              1392
+            ]
+          ]
+        }
+      ],
+      "frames": 32,
+      "background": "bbg",
+      "air": [
+        [
+          50,
+          45,
+          1770,
+          930,
+          39
+        ]
+      ],
+      "lights": [
+        [
+          917,
+          526,
+          620,
+          26,
+          6,
+          0.46
+        ]
+      ]
+    },
+    {
+      "intent": "Bloom",
+      "camera": [
+        1.15,
+        1,
+        1000,
+        444
+      ],
+      "tracks": [
+        {
+          "owner": "botanist",
+          "view": "full-right",
+          "place": [
+            -60,
+            -95,
+            1870
+          ],
+          "exposures": [
+            [
+              "p07",
+              2
+            ],
+            [
+              "x2",
+              3
+            ],
+            [
+              "x3",
+              3
+            ],
+            [
+              "p08",
+              14
+            ],
+            [
+              "p09",
+              10
+            ]
+          ],
+          "shadows": [
+            [
+              828.25,
+              1451.3461538461538,
+              748
+            ]
+          ]
+        }
+      ],
+      "frames": 32,
+      "background": "bbg",
+      "air": [
+        [
+          50,
+          45,
+          1770,
+          930,
+          39
+        ]
+      ],
+      "lights": [
+        [
+          1070,
+          609,
+          850,
+          8,
+          7,
+          0.81
+        ],
+        [
+          1120,
+          630,
+          550,
+          26,
+          20,
+          0.36
+        ]
+      ]
+    },
+    {
+      "intent": "Awe",
+      "camera": [
+        1.04,
+        1.09,
+        891,
+        490
+      ],
+      "tracks": [
+        {
+          "owner": "botanist",
+          "view": "portrait-right",
+          "place": [
+            -60,
+            -80,
+            1340
+          ],
+          "exposures": [
+            [
+              "f3",
+              18
+            ],
+            [
+              "f4",
+              14
+            ],
+            [
+              "f5",
+              9
+            ],
+            [
+              "f4",
+              6
+            ]
+          ]
+        }
+      ],
+      "frames": 47,
+      "background": "bbg",
+      "air": [
+        [
+          50,
+          45,
+          1770,
+          930,
+          39
+        ]
+      ],
+      "lights": [
+        [
+          1060,
+          534,
+          850,
+          10,
+          26,
+          0.29
+        ]
+      ]
+    },
+    {
+      "intent": "A new friend",
+      "camera": [
+        1.14,
+        1,
+        1140,
+        517
+      ],
+      "tracks": [
+        {
+          "owner": "botanist",
+          "view": "full-right",
+          "place": [
+            375,
+            -43,
+            1220
+          ],
+          "exposures": [
+            [
+              "p10",
+              8
+            ],
+            [
+              "p11",
+              12
+            ],
+            [
+              "p12",
+              9
+            ],
+            [
+              "p11",
+              21
+            ],
+            [
+              "p10",
+              13
+            ]
+          ],
+          "shadows": [
+            [
+              954.5,
+              965.8461538461538,
+              488
+            ]
+          ]
+        }
+      ],
+      "frames": 63,
+      "background": "bbg",
+      "air": [
+        [
+          50,
+          45,
+          1770,
+          930,
+          39
+        ]
+      ],
+      "lights": [
+        [
+          1095,
+          420,
+          550,
+          33,
+          26,
+          0.37
+        ]
+      ]
+    }
+  ]
+}

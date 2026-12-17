@@ -1,22 +1,25 @@
-# MarkissLabStudio
+# Архитектура MarkissLabStudio
 
-Студия Markiss Lab работает локально. [Запуск](README.md) · [Правила](AGENTS.md) · [Skill](.agents/skills/markiss-lab-cartoon/SKILL.md).
+## Production-слой
 
-## Штатная сборка
+Lore — единственный движок студии. `tools/lore/cli.mjs` управляет циклом `init → validate → plan → check → render → publish`.
 
-- [studio.mjs](presets/markiss-lab-cartoon-v1/studio.mjs) запускается через npm run markiss. init создаёт проект с src, images, audio, work и render. plan преобразует script.md в storyboard.json. Далее используется storyboard. Профиль v1 фиксирует 1080×1920, 30 FPS, 30–45 секунд и 48 кГц.
-- [Голос](tools/markiss-voice/README.md) использует .cache/markiss-tts/bin/python и models/markiss-tts. Kokoro am_fenrir выдаёт WAV и метки из энкодера. Независимая сверка Whisper остаётся отдельным шагом.
-- check создаёт новый каталог work/markiss-* с таймлайном, миксом и контактными листами. Canvas и GSAP используют Playwright и локальный Chromium из .cache/browser. Сеть страницы отключена. Для английского текста проверь pose и environment вручную, словари рассчитаны преимущественно на русский.
-- render повторяет check, затем [рендерер](tools/render.mjs) и FFmpeg кодируют видео и добавляют звук. FFprobe проверяет параметры, FFmpeg декодирует результат. После проверки немой MP4 переносится в рабочий каталог. Финальный файл остаётся в results/. HyperFrames для этого пути не требуется.
+Проект хранит воспроизводимые исходники в `projects/<id>/`. Производные timeline, jobs, кэш сцен, голоса, миксы, контактные листы и логи создаются в `temporary/<id>/`. После QC `publish` создаёт `results/<safe-youtube-title>/` и запрещает перезапись.
 
-## Воспроизводимость
+## Форматы
 
-На этой машине проверены Node.js 24.22.1, Python 3.12, FFmpeg и FFprobe. Версии пакетов записаны в package-lock.json и [requirements.lock](tools/markiss-voice/requirements.lock). Для локальной проверки используй `npm ls --offline --depth=0` и `shasum -a 256 -c tools/markiss-voice/models.sha256`. Чистая установка отдельно не проверена.
+- `lore-longform-v1`: 1920×1080, 30 FPS, 9–11 минут.
+- `lore-shorts-v1`: 1080×1920, 30 FPS, до 45 секунд.
+- `lore-preview-v1`: структурный preview-профиль.
 
-Git исключает зависимости, модели, секреты, результаты, рабочие рендеры и WAV выпусков. При переносе восстанови также каталоги projects и results, аудио и локальный кэш из резервной копии либо подготовь совместимое окружение. Эталонные записи и звуки библиотеки остаются в составе исходных ресурсов.
+Сцены описываются в `src/project.json`; схема и граф зависимостей находятся в `tools/lore/schema.mjs`, `compile.mjs` и `graph.mjs`. Визуальный рендер выполняется через локальный Playwright/Chromium и FFmpeg. Сцены кэшируются по хэшу входов и версии среды.
 
-## Gravity 001
+## Анимация и звук
 
-[Отдельный код](projects/markiss-lab-001-gravity/render.mjs) использует 35 FPS, 1575 кадров, work/index.html, audio/master-voice.json и локальный audio/mix.wav. Даже --check перезаписывает рабочие кадры. Не используй его как тест штатного пресета. В опубликованном MP4 сохранился исторический логотип.
+Универсальная библиотека 2D-анимаций находится в `library/animations/`. Lore использует локальные motion/stage-модули, GSAP и Sharp. Английская дорожка синтезируется локальным Kokoro `am_fenrir`, а Whisper выполняет независимую проверку слов и тайминга. Музыка и SFX проходят отдельный микс и проверку пиков после AAC.
 
-[Каталог](projects/markiss-lab-001-gravity/CATALOG.md) описывает подготовленные PNG и контрольные суммы оригиналов. prepare.cjs нужен только для повторной нарезки и требует полного комплекта src/images/. Пять исходных листов предметов отсутствуют. Три фона доступны в images/. Перед запуском нужна отдельная рабочая копия.
+## Регрессия
+
+Регрессионные фикстуры: `tests/fixtures/lore-test-longform`, `tests/fixtures/lore-test-shorts` и визуальная фикстура `tests/fixtures/lore-rome`. Запуск: `npm run test:lore`.
+
+Старые character-rigging, Blender, Adobe Animate и Markiss Lab Cartoon-пайплайны удалены из production-дерева. Lore-исходники и локальные модели сохраняются отдельно от Git.

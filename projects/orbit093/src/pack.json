@@ -1,0 +1,124 @@
+{
+  "loop": false,
+  "density": 0.667,
+  "pivot": 395,
+  "activeLimb": "near finger",
+  "activeShoulder": "screen-left leaf sleeve",
+  "anchorLimb": "far hand on raised knee",
+  "expressions": {
+    "f": "bsight"
+  },
+  "sheets": {
+    "bcorrect": {
+      "cells": [
+        [
+          "p02",
+          490
+        ],
+        [
+          "p05",
+          493
+        ],
+        [
+          "p08",
+          490
+        ],
+        [
+          "p11",
+          493
+        ]
+      ]
+    },
+    "bmid0": {
+      "cells": [
+        [
+          "p01",
+          492
+        ],
+        [
+          "p03",
+          492
+        ],
+        [
+          "p04",
+          492
+        ],
+        [
+          "p06",
+          492
+        ]
+      ]
+    },
+    "bmid1": {
+      "cells": [
+        [
+          "p07",
+          496
+        ],
+        [
+          "p09",
+          492
+        ],
+        [
+          "p10",
+          496
+        ],
+        [
+          "p12",
+          492
+        ]
+      ]
+    },
+    "bbloom": {
+      "cells": [
+        [
+          "x0",
+          492
+        ],
+        [
+          "x1",
+          492
+        ],
+        [
+          "x2",
+          492
+        ],
+        [
+          "x3",
+          492
+        ]
+      ]
+    },
+    "breach": {
+      "cells": [
+        [
+          "d0",
+          485
+        ],
+        [
+          "d1",
+          486
+        ],
+        [
+          "d2",
+          485
+        ],
+        [
+          "d3",
+          486
+        ]
+      ]
+    }
+  },
+  "matte": [
+    17,
+    2,
+    45
+  ],
+  "native": true,
+  "baseMaster": [
+    "bbase",
+    1053,
+    0.29032258
+  ]
+}

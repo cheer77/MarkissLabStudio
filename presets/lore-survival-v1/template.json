@@ -1,0 +1,68 @@
+{
+  "presetId": "lore-survival-v1",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "sampleRate": 48000,
+  "schemaVersion": 1,
+  "seed": 42,
+  "characters": [
+    {
+      "id": "kit",
+      "name": "Kit",
+      "design": "Poppy parka, saffron scarf",
+      "assets": []
+    }
+  ],
+  "assets": [],
+  "sounds": [],
+  "tracks": [
+    {
+      "locale": "en",
+      "voice": "am_fenrir",
+      "lines": [],
+      "subtitles": []
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ice",
+      "title": "Below",
+      "in": 0,
+      "out": 16200,
+      "scenes": [
+        {
+          "id": "s0",
+          "frames": 16200,
+          "shots": [
+            {
+              "id": "p0",
+              "in": 0,
+              "out": 16200,
+              "action": "On day thirty, the last light in the city goes out.",
+              "layers": [],
+              "cast": [
+                "kit"
+              ],
+              "camera": {
+                "x": 0.5,
+                "y": 0.5,
+                "zoom": 1
+              },
+              "animation": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "script": [
+    {
+      "id": "l0",
+      "scene": "s0",
+      "text": "On day thirty, the last light in the city goes out.",
+      "inSample": 24000,
+      "outSample": 192000
+    }
+  ]
+}

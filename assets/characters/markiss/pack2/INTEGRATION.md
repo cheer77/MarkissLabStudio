@@ -1,6 +1,6 @@
 # Маркиз · Character Pack 2.0 · фаза 2.5
 
-README.md и manifest.json в этом каталоге взяты из финального пакета без правок. Путь file отсчитывается от assets/characters/markiss. Модуль display.js выбирает по имени файла только рабочие спрайты фронтальной позы. Запуск через локальный маршрутизатор projects/phase25-markiss/src/run.mjs.
+README.md и manifest.json в этом каталоге взяты из финального пакета без правок. Путь file отсчитывается от assets/characters/markiss. Модуль display.js выбирает по имени файла только рабочие спрайты фронтальной позы. Историческая проба Pack 2 завершена и не входит в актуальный запуск.
 
 ## Система координат
 
@@ -14,4 +14,4 @@ createMarkiss() возвращает draw(context, pose), front и plate. Мас
 
 ## Локальная проверка
 
-Из корня запускайте node projects/phase25-markiss/src/check.mjs для контроля пакета. Команда node projects/phase25-markiss/src/run.mjs --preview сохраняет plate.png, compare.png и кадры в work. Слева в compare.png оригинал. Без --preview создаётся results/markiss-pack-25.mp4 с защитой от перезаписи. Движение и камера описаны в scene.js. Тест без звука.
+Историческая проверка Pack 2 выполнялась отдельной пробой и не требуется для текущего движка. Движение и камера описаны в scene.js. Тест без звука.

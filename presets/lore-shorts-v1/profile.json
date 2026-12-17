@@ -1,0 +1,16 @@
+{
+  "presetId": "lore-shorts-v1",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "sampleRate": 48000,
+  "minFrames": 900,
+  "maxFrames": 1350,
+  "safeInsets": [
+    72,
+    160,
+    180,
+    350
+  ],
+  "layout": "vertical"
+}
