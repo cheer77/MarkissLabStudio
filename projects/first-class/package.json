@@ -1,0 +1,5 @@
+{
+  "name":"markiss-phase10-first-class","private":true,"version":"0.1.0",
+  "dependencies":{"@napi-rs/canvas":"0.1.100"},
+  "scripts":{"test":"node test.cjs","short":"bash render.sh portrait 1080 60","wide":"bash render.sh wide 1920 30","draft":"bash render.sh portrait 432 30"}
+}
