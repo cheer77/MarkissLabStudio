@@ -11,6 +11,7 @@ const projectArg=/^(?:projects|tests\/fixtures)\/[a-zA-Z0-9][a-zA-Z0-9_-]*$/;
 const initArg=/^projects\/[a-zA-Z0-9][a-zA-Z0-9_-]*$/;
 const usage = 'npm run lore -- init projects/<id> <' + presets.join('|') +
   '> | plan|validate|check|render|publish projects/<id> | audio projects/<id> <locale> <new-basename>' +
+  ' | adventure projects/<id> validate|plan|check|render|score wide|portrait width fps [trial-name]' +
   ' | cels projects/<id> validate|plan|check|render [trial-name]';
 function safe(file) {
   if (fs.realpathSync(file) !== file) throw Error('Unexpected link: ' + file);
@@ -56,6 +57,15 @@ function draft(p, dir) {
 import {beforeFinal,stages} from './review.mjs'
 export async function main(args) {
   const [command, folder, name] = args;
+  if(command==='adventure'){
+    if(!initArg.test(folder)||args.length!==(['render','score'].includes(name)?7:6))throw Error(usage);
+    if(name==='score'){
+      const {audioTrial}=await import('./adventure-audio.mjs');
+      return audioTrial(safe(root+'/'+folder),...args.slice(3));
+    }
+    const {adventure}=await import('./adventure.mjs');
+    return adventure(safe(root+'/'+folder),args.slice(2));
+  }
   if(command==='cels'){
     if(!projectArg.test(folder)||args.length!==(name==='render'?4:3))throw Error('cels projects/<id> validate|plan|check|render [trial-name]');
     const {trial}=await import('./cel-trial.mjs');
