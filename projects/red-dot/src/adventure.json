@@ -1,6 +1,0 @@
-{
-  "profile": "short",
-  "story": "story.json",
-  "board": "board.json",
-  "stage": "scene.cjs"
-}

@@ -1,28 +1,66 @@
-# MarkissLabStudio
+# MarkissLabStudio · Blender V3
 
-Локальная студия оригинальных сюжетных 2D-роликов Markiss Lab.
+Локальная студия 2D-анимации Moonstep. Проверено на macOS с Blender 5.3.1, Python 3.14 и FFmpeg с libx264 и ffprobe. Для запуска нужен Python 3.11 или выше. Blender ищется в PATH и в /Applications/Blender.app. Переменная BLENDER задаёт путь к исполняемому файлу.
 
-Новый production-стандарт:
+## Рабочий процесс
 
-- longform: 9–11 минут, 16:9, английская озвучка `am_fenrir`;
-- Shorts: до 45 секунд, вертикальный формат, английская озвучка `am_fenrir`;
-- единственный production-движок — Lore;
-- промежуточные материалы хранятся в `temporary/<video-id>/`, публикация — в `results/<safe-youtube-title>/`.
+| Путь | Назначение |
+|---|---|
+| `core/blender/` | Риги, движения, сборка сцен, камера, эффекты, проверки, звук и рендер |
+| `projects/<имя>/` | Исходники конкретного ролика, включая scene.blend или scene.json |
+| `temporary/<имя>/` | Тесты, сборки, исходные сцены проб, кадры, звук, черновик, логи и отчёты |
+| `results/<имя>/` | Финальный MP4, английские SRT, обложки и youtube.md |
+| `studio.py` | Точка входа для сборки и рендера |
+| `AGENTS.md`, `.gitignore` | Правила работы и исключения Git |
 
-## Основной цикл
+Из корня запускай `python3 studio.py video-name` для scene.blend. Флаг `--scene projects/video-name/shot.blend` выбирает другой исходник. Флаг `--build` собирает новую редактируемую сцену из scene.json и сразу делает черновик. Для теста на этом Mac используй `python3 studio.py core-validation --build`. Описание пробы находится только в temporary. Рабочие папки не переносятся через Git.
 
-```sh
-npm run lore -- init projects/<id> lore-longform-v1
-npm run lore -- validate projects/<id>
-npm run lore -- plan projects/<id>
-npm run lore -- check projects/<id>
-npm run lore -- render projects/<id>
-npm run lore -- publish projects/<id>
+В сцене нужны активная камера, таймлайн 60 FPS и звуковые дорожки в секвенсоре при наличии звука. Упакуй ресурсы в .blend. Видеомонтаж в секвенсоре не поддерживается. Скрипт не сохраняет изменения в исходный .blend. Каждый запуск получает новую папку кадров и лог studio.log. После декодирования и проверки параметров рабочий MP4 появляется по пути `temporary/<имя>/<имя>.mp4`. Сохрани этот каталог до утверждения. Файл draft.json связывает черновик с исходником по SHA-256.
+
+| Профиль | Размер и частота | Сглаживание | Кодирование |
+|---|---|---|---|
+| По умолчанию | 1920×1080 × 50% = 960×540, 60 FPS | FXAA | H.264 CRF 19, veryfast |
+| Утверждённый финал | 1920×1080 × 100%, 60 FPS | 32 выборки | H.264 CRF 16, slow |
+
+Оба профиля сохраняют все кадры, физику и тайминг. Звук при наличии сводится в стерео AAC 48 кГц, 256 кбит/с. Только после прямого «Окей, это финал» и проверок из AGENTS.md допустима команда `python3 studio.py video-name --final "Окей, это финал"`. Она заново рендерит согласованный .blend. Изменённый исходник или MP4 требуют нового черновика и согласования. Непустая папка результата защищена. Тест core-validation всегда остаётся черновиком.
+
+## Библиотека Moonstep V3
+
+В Markiss-Cast.blend доступны коллекции ML_Pip, ML_Kit, ML_Markiss, ML_Ember и ML_Spear. Используй Append → Collection и контроллер ROOT с одинаковым масштабом по X и Y. Камера ортографическая, смотрит с +Z на плоскость XY. Режим Workbench, Flat, Material, Standard.
+
+Motion.json содержит 900 отсчётов для каждой модели. Clips.json задаёт 26 именованных диапазонов. Исходники ригов в rig/ сохраняют построение дуг, сгибы, опору лап и кинематику хвата. Для проверки регенерации запускай Blender в отдельном фоновом процессе с `-b --factory-startup --python-exit-code 1 -P core/blender/rig/library.py`. Полученные модель и банк останутся в temporary/core-validation/rig-*. Сравни их с утверждёнными перед заменой.
+
+Минимальное описание сцены в projects/video-name/scene.json
+
+```json
+{
+  "name": "video-name", "frames": 140,
+  "camera": [545, 120, 685], "stage": "sundown",
+  "actors": [
+    {"model":"Ember","actions":[{"at":1,"clip":"Ember.fall","origin":"shot"}]},
+    {"model":"Markiss","at":[0,0,44],"actions":[{"at":1,"clip":"Markiss.trip","origin":"shot"}]}
+  ],
+  "contacts": [{"actor":1,"channel":"Paw.3","frames":[27,72],"tolerance":0.1}],
+  "foley": [["wood",27,0.18,0.22,1060],["hit",103,0.85,0.36,1.5]]
+}
 ```
 
-Для Shorts выберите `lore-shorts-v1`. Для структурного preview используйте `lore-preview-v1`.
+- Нумерация кадров начинается с 1. У актёра at задаёт XYZ, mirror отражает по X, scale меняет размер. У действия at задаёт кадр начала. Доступны clip или включительный range, speed, offset по X, reverse, ground для Travel. Значение origin по умолчанию local центрирует начальную позицию по X. Для синхронной пары используй shot, общий старт, темп и трансформацию. После смены ролей перепроверь кисти, направление взгляда и опору.
+- У двуногих Hip, Chest, Bend, Head, Knee, Foot, Elbow и Hand управляют позой. Near и Far обозначают стороны. У Маркиза Travel перемещает тело. Joint, Wrist и Paw управляют четырьмя лапами. Tail.0–17 управляют хвостом. У копья общая ось Pole. Контакты задаются при постановке. Автоматического решателя столкновений нет.
+- contacts проверяет неподвижную опору в мировых координатах. Для хвата добавь поле spear с индексом актёра-копья. Индексы актёров начинаются с 0. Превышение tolerance останавливает сборку. Проверь силуэты до и после контакта, перенос веса, инерцию и амортизацию.
+- camera задаёт X, Y и ширину. cameraKeys принимает список четверок [кадр, X, Y, ширина]. followCat следует за первым актёром-котом. Для фона используй sundown с параллаксом или цвета sky и floor. В effects передавай события [тип, кадр, X, Y, сила] с типом impact или dust. Поле wind задаёт число летящих листьев. В trails можно указать [индекс актёра, канал, начало, конец] для штриха по траектории конечности.
+- В audio передавай список объектов с file относительно scene.json и стартовым кадром at. В foley доступны hit, air, step, wood, steel, skid, cat, drum и tone. После типа и кадра идут параметры из foley.py. Новые движения, взаимодействия и эффекты выноси в общую библиотеку, чтобы ускорять выпуск без потери качества.
 
-Исходники проекта находятся в `projects/<id>/src`, `images` и `audio`. Lore-рендер использует локальный Chromium, Sharp, GSAP, Kokoro `am_fenrir` и независимую Whisper-проверку.
+## Локальный звук
 
-Регрессия запускается командой `npm run test:lore`.
+В core/blender/audio находятся voice.json, синтез речи, разметка слов и проверка Whisper. Локальные models/, .venv/ (Python 3.12), .whisper/, samples/ и sfx/ остаются на машине. Для переноса нужны локальные веса, файлы звуков и окружение с версиями из requirements.lock. Проверь веса командой `shasum -a 256 -c models.sha256` из каталога audio.
 
+Для реплик подготовь массив JSON с полями text, delivery и pause в секундах. Синтезируй из корня в существующую временную папку. WAV и одноимённый JSON защищены от перезаписи.
+
+```sh
+audio=core/blender/audio
+"$audio/.venv/bin/python" -B "$audio/voice.py" am_fenrir projects/video-name/lines.json temporary/video-name/voice.wav
+"$audio/.venv/bin/python" -B "$audio/verify.py" temporary/video-name/voice.wav temporary/video-name/heard.json en
+```
+
+Проверяй распознавание по авторскому тексту. Whisper не заменяет субтитры.
