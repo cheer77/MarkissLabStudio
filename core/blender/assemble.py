@@ -1,5 +1,5 @@
 """Run from Blender in background mode. Usage: studio.py NAME --build"""
-import bpy,json,sys,math
+import bpy,json,sys,math,hashlib
 from pathlib import Path
 base=Path(__file__).resolve().parent
 def read(name):return json.loads(Path(name).read_text(encoding="utf-8"))
@@ -86,22 +86,12 @@ for actor,channel,start,end in spec.get("trails",[]):
  trail(casts[actor][channel],start,end)
 for event in spec.get('effects',[]):burst(*event)
 for frame,title in spec.get("markers",[]):s.timeline_markers.new(title,frame=frame)
-tracks_audio=[]
-if spec.get('foley'):
- import foley
- wav=target.with_suffix('.wav')
- foley.render(spec['foley'],s.frame_end,wav)
- tracks_audio.append((wav,1))
-for audio in spec.get('audio',[]):
- wav=(source.parent/audio['file']).resolve(strict=True)
- tracks_audio.append((wav,audio.get('at',1)))
-if tracks_audio:
- ed=s.sequence_editor_create()
- for i,(wav,start) in enumerate(tracks_audio,1):
-  strip=ed.strips.new_sound(wav.name,str(wav),i,start)
-  strip.sound.pack()
- s.sync_mode='AUDIO_SYNC'
- s.audio_distance_model='NONE'
+# Only the checked external master is muxed. Legacy procedural cues stay inactive.
+if spec.get("audio") or spec.get("foley") or spec.get("sound"):
+ if not (target.parent.parent/"audio-plan.json").is_file():
+  raise ValueError("Prepare a licensed audio plan and mix before building a sound scene")
+ s["markiss_audio_required"]=True
+s["markiss_spec_sha256"]=hashlib.sha256(source.read_bytes()).hexdigest()
 for screen in bpy.data.screens:
  for area in screen.areas:
   if area.type=='VIEW_3D':

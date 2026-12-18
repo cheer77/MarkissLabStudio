@@ -7,15 +7,16 @@
 | Путь | Назначение |
 |---|---|
 | `core/blender/` | Риги, движения, сборка сцен, камера, эффекты, проверки, звук и рендер |
+| `core/audio/` | Поиск, права, локальный каталог, план, сведение, контроль звука |
 | `projects/<имя>/` | Исходники конкретного ролика, включая scene.blend или scene.json |
 | `temporary/<имя>/` | Тесты, сборки, исходные сцены проб, кадры, звук, черновик, логи и отчёты |
 | `results/<имя>/` | Финальный MP4, английские SRT, обложки и youtube.md |
 | `studio.py` | Точка входа для сборки и рендера |
 | `AGENTS.md`, `.gitignore` | Правила работы и исключения Git |
 
-Из корня запускай `python3 studio.py video-name` для scene.blend. Флаг `--scene projects/video-name/shot.blend` выбирает другой исходник. Флаг `--build` собирает новую редактируемую сцену из scene.json и сразу делает черновик. Для теста на этом Mac используй `python3 studio.py core-validation --build`. Описание пробы находится только в temporary. Рабочие папки не переносятся через Git.
+Из корня запускай `python3 studio.py video-name` для scene.blend. Флаг `--scene projects/video-name/shot.blend` выбирает другой исходник. Флаг `--build` собирает новую редактируемую сцену из scene.json и сразу делает черновик. Исходная проверка core-validation хранится локально. Для повторной сборки старых звуковых сцен сначала подготовь план и мастер по новым правилам. Рабочие папки не переносятся через Git.
 
-В сцене нужны активная камера, таймлайн 60 FPS и звуковые дорожки в секвенсоре при наличии звука. Упакуй ресурсы в .blend. Видеомонтаж в секвенсоре не поддерживается. Скрипт не сохраняет изменения в исходный .blend. Каждый запуск получает новую папку кадров и лог studio.log. После декодирования и проверки параметров рабочий MP4 появляется по пути `temporary/<имя>/<имя>.mp4`. Сохрани этот каталог до утверждения. Файл draft.json связывает черновик с исходником по SHA-256.
+В сцене нужны активная камера, таймлайн 60 FPS и проверенный внешний мастер при наличии звука. Существующие звуковые дорожки секвенсора используются как ориентир при постановке и исключены из выходного микса. Упакуй ресурсы в .blend. Видеомонтаж в секвенсоре не поддерживается. Скрипт не сохраняет изменения в исходный .blend. Каждый запуск получает новую папку кадров и лог studio.log. После декодирования и проверки параметров рабочий MP4 появляется по пути `temporary/<имя>/<имя>.mp4`. Сохрани этот каталог до утверждения. Файл draft.json связывает черновик с исходником по SHA-256.
 
 | Профиль | Размер и частота | Сглаживание | Кодирование |
 |---|---|---|---|
@@ -41,7 +42,7 @@ Motion.json содержит 900 отсчётов для каждой модел
     {"model":"Markiss","at":[0,0,44],"actions":[{"at":1,"clip":"Markiss.trip","origin":"shot"}]}
   ],
   "contacts": [{"actor":1,"channel":"Paw.3","frames":[27,72],"tolerance":0.1}],
-  "foley": [["wood",27,0.18,0.22,1060],["hit",103,0.85,0.36,1.5]]
+  "markers": [[27,"Foothold"],[103,"Landing"]]
 }
 ```
 
@@ -49,7 +50,7 @@ Motion.json содержит 900 отсчётов для каждой модел
 - У двуногих Hip, Chest, Bend, Head, Knee, Foot, Elbow и Hand управляют позой. Near и Far обозначают стороны. У Маркиза Travel перемещает тело. Joint, Wrist и Paw управляют четырьмя лапами. Tail.0–17 управляют хвостом. У копья общая ось Pole. Контакты задаются при постановке. Автоматического решателя столкновений нет.
 - contacts проверяет неподвижную опору в мировых координатах. Для хвата добавь поле spear с индексом актёра-копья. Индексы актёров начинаются с 0. Превышение tolerance останавливает сборку. Проверь силуэты до и после контакта, перенос веса, инерцию и амортизацию.
 - camera задаёт X, Y и ширину. cameraKeys принимает список четверок [кадр, X, Y, ширина]. followCat следует за первым актёром-котом. Для фона используй sundown с параллаксом или цвета sky и floor. В effects передавай события [тип, кадр, X, Y, сила] с типом impact или dust. Поле wind задаёт число летящих листьев. В trails можно указать [индекс актёра, канал, начало, конец] для штриха по траектории конечности.
-- В audio передавай список объектов с file относительно scene.json и стартовым кадром at. В foley доступны hit, air, step, wood, steel, skid, cat, drum и tone. После типа и кадра идут параметры из foley.py. Новые движения, взаимодействия и эффекты выноси в общую библиотеку, чтобы ускорять выпуск без потери качества.
+- Для звуковой сцены укажи `"sound": true` и добавь маркеры. Старые поля audio и foley теперь требуют отдельного лицензированного плана. Исходный foley.py сохранён, его синтез исключён из сборки. При рендере подключается только проверенный master.wav.
 
 ## Локальный звук
 
@@ -64,3 +65,70 @@ audio=core/blender/audio
 ```
 
 Проверяй распознавание по авторскому тексту. Whisper не заменяет субтитры.
+
+## Звуковая режиссура
+
+Обязательный навык [$markiss-sound-direction](.agents/skills/markiss-sound-direction/SKILL.md) разбирает промпт и сценарий. Codex выбирает и проверяет источники, режиссирует паузы и готовит список cues. Python сравнивает доступные записи по параметрам, рассчитывает привязки и сводит выбранные слои. Движок использует существующее окружение core/blender/audio/.venv с NumPy, FFmpeg с libmp3lame и ffprobe. Если окружение отсутствует, нужен NumPy в основном Python. Отдельные сервисы не запускаются.
+
+### Поиск и предпочтения
+
+Постоянное хранилище по умолчанию находится в ~/Music/MarkissLab. Для переноса скопируй всё дерево за пределы проекта и задай MARKISS_AUDIO_HOME. SQLite, относительные пути, оригиналы, подтверждения и история находятся вместе. Обновляй библиотеку из одного процесса за раз.
+
+```sh
+python3 studio.py audio list
+python3 studio.py audio preferences
+python3 studio.py audio search "snow" --category sfx
+python3 studio.py audio search "" --category music --energy 0.9 --bpm 120 --seconds 10
+python3 studio.py audio find "sword swing" --category sfx
+python3 studio.py audio verify
+python3 studio.py audio reindex
+```
+
+Команда verify сверяет целостность и права. reindex сохраняет резервный SQLite рядом и строит индекс из licenses/<id>/record.json. Для потерянного оригинала восстанови файл по относительному пути из резервной копии и выполни verify. Идентификаторы образованы из SHA-256. Заново выбранный источник или дубликат не добавляется второй раз. История учитывает сборки, включая тестовые. Автооценка BPM приблизительна.
+
+Только после явной оценки владельца примени `python3 studio.py audio rate ID Preferred --rating 5 --note "Комментарий"`. Возможны Untested, Approved, Preferred и Rejected. Вместо ID допускаются voice:Pip, direction:video-name и ключи вида music:cyberpunk, sfx:sword, ambience:wind по подкатегории. Отклонённые записи не подбираются. Отклонение режиссуры блокирует её повторное применение под тем же именем до смены статуса.
+
+### Пополнение библиотеки и права
+
+**Made using Openverse. Not endorsed or certified by Openverse.** [Условия API](https://docs.openverse.org/terms_of_service). Поиск find сначала проверяет локальные совпадения. Только при отсутствии подходящих записей он делает один запрос к Openverse без ключа. Анонимные лимиты задаёт сервис. При исчерпании остановись, для повышенных лимитов нужна регистрация приложения Openverse. Платные тарифы и прямые запросы к [Freesound API](https://freesound.org/docs/api/terms_of_use.html) исключены. [Jamendo API](https://devportal.jamendo.com/api_terms_of_use) не подключён из-за условий коммерческого использования.
+
+Внешний отбор ограничен записями с публичной страницей автора и явно указанным HQ MP3 на Freesound. Это сжатые файлы. Проверяй [условия портала и п. 6 о правах на записи](https://freesound.org/help/tos_web/), не используй сам портал в коммерческих сервисах. Для каждой позиции проверь первичность, описание автора и сторонние сэмплы. Если доступ или права сомнительны, не импортируй. Команда `python3 studio.py audio fetch request.json` после сравнения кандидатов повторяет локальный поиск и проверяет страницу, ID, автора, ссылку файла и CC0. Для request.json задай query, original_url, openverse_id, category, subcategory, tags (массив), mood, energy (0–1), review (итог проверки), при необходимости seconds и bpm. Не отправляй в запросах частные сценарии, ключи или персональные данные.
+
+Для локальной записи, голоса или файла из [официальной YouTube Audio Library](https://support.google.com/youtube/answer/3376882?hl=en) используй `python3 studio.py audio import FILE metadata.json SOURCE_PROOF TERMS_PROOF`. В YouTube Studio нужен вход и штатное скачивание с фильтром без атрибуции. Прямых загрузок из видео нет. Расширение голосов, включая возможный будущий ElevenLabs, предусмотрено через импорт готового разрешённого файла. Платных запросов нет.
+
+Для metadata.json необходимы строковые source, source_id, title, author, original_url, license, version, license_url, review, category, subcategory, mood, credit, список tags и число energy. Для category допустимы music, ambience, sfx, animals и characters. Подкатегории и теги свободные. Укажи логические free, commercial_sync, monetization и verified только после проверки. Они должны быть истинными. Обязательны документальные доказательства. Программа проверяет поля, наличие и хеши документов. Смысл внешних договоров, скриншотов и права на голос проверяет режиссёр.
+
+Допустимые значения license в порядке приоритета — CC0 (1.0), YouTube Audio Library, Reviewed для других подтверждённых лицензий и CC BY (4.0, только музыка). Для CC указывай канонический HTTPS URL Creative Commons с завершающим слешем. Для первых трёх attribution должен быть false, credit пуст. Для CC BY установи attribution в true и скопируй полный текст с автором, названием, обеими ссылками и указанием правок на английском (edited). Не более одной такой композиции в выпуске. CC0 не исключает претензии третьих лиц и Content ID.
+
+### Сцена и сведение
+
+Пример cues.json для сцены с маркерами из примера выше. Укажи в scene.json поле sound. Для отдельного аудиотеста без сцены задай frames и start вместо marker.
+
+```json
+{
+  "frames": 140,
+  "cues": [
+    {"type":"sfx","query":"wood creak","scene":1,"marker":"Foothold","length":34,
+     "description":"Board bends under a paw","material":"wood","subject":"Markiss","pan":0.2},
+    {"type":"sfx","query":"body impact","scene":1,"marker":"Landing","length":37,
+     "description":"Ember lands","material":"wood","subject":"Ember","offset":0.46,"priority":9}
+  ],
+  "pauses":[{"type":"silence","start":65,"end":100}],
+  "youtube":{"title":"The Last Step","description":"One loose board stands between Ember and a very patient cat.","hashtags":["#Animation","#MarkissLab"]}
+}
+```
+
+```sh
+python3 studio.py audio plan video-name projects/video-name/cues.json
+python3 studio.py audio mix video-name
+python3 studio.py audio licenses video-name
+python3 studio.py audio check video-name
+python3 studio.py audio qc temporary/video-name/master.mp3
+python3 studio.py audio --offline mix video-name
+```
+
+- Укажи asset_id или query с категорией, настроением mood, energy и bpm по необходимости. Порядок событий задаёт выбор вариантов. При изменении тайминга повтори plan и mix. Для точного повтора используй ранее полученный audio-plan.json и mix без повторного подбора.
+- Диапазоны start/end включительны от 1, length в кадрах, offset и fade_in/fade_out в секундах. Для привязки используй marker или нулевой индекс contact в проверенных contacts сцены. lead_frames запускает замах до контакта. Для ручного .blend задавай одновременно имя маркера и его номер кадра start. Проверка Blender сравнит привязку перед первым кадром. Совпадение изображения и атаки записи дополнительно проверяй вручную.
+- Дорожки music, dialogue, narration, characters, sfx и ambience сохраняются в stems/. Для речи требуется text. Для реального кошачьего голоса используй category animals, subcategory cat и дорожку characters. Настраивай volume_db (целевой пик фрагмента до пространственных поправок), pan и pan_end от −1 до 1, distance (1 вблизи), acoustics (outside, room, hall, cave), priority от 0 до 10. Укажи относительные mass, speed, size и force с базой 1 либо явную intensity. automation задаёт пары [секунды, изменение дБ]. Для кроссфейда наложи два фрагмента с противоположными фейдами. Для пауз выбери silence, comic или music_stop.
+- Сведение использует float32, 48 кГц, стерео, автоматическое приглушение под речь и приоритетные события, EQ, компрессию и лимитер. Контроль измеряет LUFS, LRA, true peak, моно и число декодированных сэмплов. Разборчивость дополнительно проверь на слух. При наличии речи сверь Whisper. Изменение плана, прав, сцены или мастера требует проверки и нового черновика.
+- Только после согласования финала формируется youtube.md из поля youtube и обязательных упоминаний. Для немой сцены подготовь такой же объект в projects/<имя>/youtube.json. Технический список не публикуется. Аудиотест остаётся в temporary/audio-library-test/. Локальная пересборка обеих демонстраций на этом Mac выполняется через `python3 studio.py audio --offline demo audio-library-test` с сохранёнными preview.json и audio-plan.json.

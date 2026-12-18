@@ -32,11 +32,25 @@ r.image_settings.compression = 12
 r.filepath = str(work/"frames"/"f######")
 r.use_overwrite = False
 r.use_file_extension = True
-audio = bool(s.sequence_editor and any(t.type == 'SOUND' and not t.mute
+# Never export unchecked embedded sound. An approved external mix replaces all guide tracks.
+guide = bool(s.sequence_editor and any(t.type == 'SOUND' and not t.mute
                                       for t in s.sequence_editor.strips_all))
+audio = (work/"audio-plan.json").is_file()
+if (guide or s.get("markiss_audio_required") or any(o.type=="SPEAKER" for o in s.objects)) and not audio:
+    raise ValueError("Sound scene requires an audio plan, license check and master")
 if audio:
-    bpy.ops.sound.mixdown(filepath=str(work/"mix.wav"), container='WAV', codec='PCM',
-                           format='S16', mixrate=48000, channels='STEREO')
+    plan = json.loads((work/"audio-plan.json").read_text())
+    if (s.frame_start != 1 or plan["frames"] != s.frame_end or not (work/"mix.wav").is_file()
+            or (s.get("markiss_spec_sha256") and s["markiss_spec_sha256"] != plan["scene_sha256"])):
+        raise ValueError("Audio timeline mismatch")
+    for e in plan["events"]:
+        bind = e["binding"]
+        if bind["marker"]:
+            marker = s.timeline_markers.get(bind["marker"])
+            if not marker or marker.frame != bind["frame"]:
+                raise ValueError("Replan moved marker: "+bind["marker"])
+        if bind["kind"] == "contact" and not s.get("markiss_spec_sha256"):
+            raise ValueError("V3 contact cues require a verified build. Use timeline markers on hand-authored scenes")
 metadata = dict(start=s.frame_start, frames=s.frame_end-s.frame_start+1, audio=audio,
                 percentage=r.resolution_percentage, aa=s.display.render_aa, fps=r.fps)
 (work/"render.json").write_text(json.dumps(metadata, indent=2))

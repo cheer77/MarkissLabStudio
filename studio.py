@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import sys
 
 ROOT = Path(__file__).resolve().parent
 CORE = ROOT / "core/blender"
@@ -69,11 +70,15 @@ def encode(work, name, final):
     if info["audio"] and (len(streams)!=2 or streams[1]["codec_name"]!="aac"
                           or streams[1]["sample_rate"]!="48000"):
         raise SystemExit("Invalid audio")
+    if info["audio"]:
+        from core.audio.mixing import measure
+        qc = measure(movie, count/60)
+        (work/"aac-qc.json").write_text(json.dumps(qc, indent=2))
     return movie
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, epilog="Audio tools: python3 studio.py audio --help")
     parser.add_argument("name")
     parser.add_argument("--build", action="store_true", help="assemble a new scene from scene.json")
     parser.add_argument("--scene", type=Path, help="existing local .blend")
@@ -96,8 +101,21 @@ def main():
         (ROOT/kind).mkdir(exist_ok=True)
     folder.mkdir(parents=True, exist_ok=True)
     receipt = folder/"draft.json"
+    sound = publication = None
+    if (folder/"audio-plan.json").exists() or (folder/"audio-mix.json").exists():
+        audio_python()
+        from core.audio.direction import preflight
+        sound, publication = preflight(folder, final)
+    elif final:
+        meta = ROOT/"projects"/name/"youtube.json"
+        if not meta.is_file():
+            parser.error("Provide English publication copy in youtube.json for a silent release")
+        audio_python()
+        from core.audio.direction import youtube
+        publication = youtube({"youtube":json.loads(meta.read_text())}, {})
+
     if final:
-        if name == "core-validation":
+        if name in ("core-validation","audio-library-test"):
             parser.error("Validation is draft-only")
         if result.exists() and any(result.iterdir()):
             parser.error("Protected result already exists")
@@ -117,20 +135,31 @@ def main():
     if (scene.suffix != ".blend" or not scene.is_file() or
             not any(scene.is_relative_to(p) for p in (folder,ROOT/"projects"/name))):
         parser.error("Expected a .blend inside this video's project or temporary folder")
-    identity = dict(source=str(scene.relative_to(ROOT)), sha256=sha(scene))
+    identity = dict(source=str(scene.relative_to(ROOT)), sha256=sha(scene), sound=sound)
     preview = folder/f"{name}.mp4"
-    if final and (draft["sha256"] != identity["sha256"] or not preview.is_file()
+    if final and (draft.get("sound") != sound or draft["sha256"] != identity["sha256"] or not preview.is_file()
                   or draft["video_sha256"] != sha(preview)):
         parser.error("Source or preview changed. A new approved draft is required")
     work = Path(tempfile.mkdtemp(dir=folder, prefix="final-" if final else "draft-"))
+    if sound:
+        for original, dest, key in [("audio-plan.json","audio-plan.json","plan"),("master.wav","mix.wav","master")]:
+            shutil.copyfile(folder/original,work/dest)
+            if sha(work/dest) != sound[key]:
+                parser.error("Audio changed before render")
     run(work, BLENDER, "-b", "--factory-startup", scene, "--python-exit-code", "1",
         "-P", CORE/"render.py", "--", work, args.final or "draft")
+    if sound and (preflight(folder,final)[0] != sound or sha(work/"mix.wav") != sound["master"]):
+        parser.error("Audio changed during render")
     movie = encode(work, name, final)
     if sha(scene) != identity["sha256"]:
         parser.error("Source changed during render")
     if final:
         result.mkdir(parents=True, exist_ok=True)
         output = result/movie.name
+        if publication:
+            (work/"youtube.md").write_text(publication)
+            os.link(work/"youtube.md", result/"youtube.md")
+            (work/"youtube.md").unlink()
         os.link(movie, output)
         movie.unlink()
     else:
@@ -142,5 +171,16 @@ def main():
     print(output)
 
 
+def audio_python():
+    python = CORE/"audio/.venv/bin/python"
+    if python.is_file() and Path(sys.executable) != python:
+        os.execv(python, [str(python), "-B", __file__, *sys.argv[1:]])
+
+
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:2] == ["audio"] and len(sys.argv)>2 and sys.argv[2] not in ("--scene","--build","--final"):
+        audio_python()
+        from core.audio.cli import entry
+        entry()
+    else:
+        main()
