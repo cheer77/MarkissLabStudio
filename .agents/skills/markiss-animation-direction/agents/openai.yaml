@@ -1,0 +1,4 @@
+interface:
+  display_name: "Markiss Animation Direction"
+  short_description: "Постановка и проверка анимации Moonstep V3"
+  default_prompt: "Примени $markiss-animation-direction для постановки сцены в Blender V3."

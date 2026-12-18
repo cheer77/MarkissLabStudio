@@ -31,9 +31,19 @@ def panel(y,z,c):
  mat=bpy.data.materials.new(c);mat.diffuse_color=[((v/255+.055)/1.055)**2.4 for v in bytes.fromhex(c)]+[1];m.materials.append(mat)
  obj=bpy.data.objects.new('Backdrop',m);s.collection.objects.link(obj);obj.location.z=z
 layers=[]
+planned=spec.get('animation')
+if planned:
+ from motion.catalog import digest
+ from rig import landscape
+ baked=read(source.parent/'tracks.json')
+ if digest(baked)!=spec['samples'] or digest(read(source.parent/'animation-plan.json'))!=planned:raise ValueError('Rebuild motion plan')
+ if spec['stage'] in ('alpine','bridge'):
+  layers=landscape.landscape(spec['stage'],spec['set'])
+ prop_objects=[landscape.prop(item) for item in spec['props']]
+ for response in spec['responses']:landscape.response(**response)
 if spec.get("stage")=="sundown":
  layers=stage.sundown()
-else:
+elif not layers:
  panel(2800,-510,spec.get('sky','ffe4bb'));panel(0,-500,spec.get('floor','e9a47e'))
 def add(actor):
  name=actor['model']
@@ -46,12 +56,30 @@ def add(actor):
  root.scale=(scale*(-1 if actor.get('mirror') else 1),scale,1)
  for frame,z in actor.get('depth',[]):
   root.location.z=z;root.keyframe_insert(data_path='location',index=2,frame=frame)
- for ev in actor.get('actions',[]):
-  src,start,stop=clips[ev['clip']] if 'clip' in ev else (name,*ev['range'])
-  if not 1<=start<=stop<=len(tracks[src]):raise ValueError(ev)
-  assert (src==name) or (src in ('Kit','Pip','Ember') and name in ('Kit','Pip','Ember'))
+ if planned:
+  for ob in group.objects:
+   if ob.name.startswith(('Grounding','Contact','Cat shadow')):ob.hide_render=True
+  for f,sign in actor.get('turns',[]):
+   head=controls['Head']
+   for frame,sx in [(1,1),(f-3,-sign),(f,sign)]:
+    head.scale.x=sx;head.keyframe_insert(data_path='scale',index=0,frame=frame)
+  if name!='Spear':
+   stage.layer('Footprint')
+   shadow=stage.ell('592e46' if spec['stage']=='bridge' else '3b4060',0,1,1,1,-1)
+   for f,row in enumerate(baked[actor['id']],1):
+    x,y=row.get('Hip',row.get('Travel'))
+    strength=max(0,min(1,1-(y-(0 if name=='Markiss' else 105))/270)) if y>=0 else 0
+    stage.put(shadow,-x if actor.get('mirror') else x,1,(50 if name=='Markiss' else 68)*strength,3*strength)
+    landscape.key(shadow,f)
+ for ev in ([dict(at=1,origin='shot')] if planned else actor.get('actions',[])):
+  if planned:
+   src=name;data=baked[actor['id']]
+  else:
+   src,start,stop=clips[ev['clip']] if 'clip' in ev else (name,*ev['range'])
+   if not 1<=start<=stop<=len(tracks[src]):raise ValueError(ev)
+   assert (src==name) or (src in ('Kit','Pip','Ember') and name in ('Kit','Pip','Ember'))
   # Retarget left/right by mirroring the complete root, not by swapping elbows.
-  data=tracks[src][start-1:stop]
+   data=tracks[src][start-1:stop]
   if ev.get('reverse'):data=data[::-1]
   path=ev.get('origin','local')
   baseX=data[0].get('Hip',data[0].get('Travel',data[0].get('Pole')))[0] if path=='local' else 0
@@ -86,6 +114,9 @@ for actor,channel,start,end in spec.get("trails",[]):
  trail(casts[actor][channel],start,end)
 for event in spec.get('effects',[]):burst(*event)
 for frame,title in spec.get("markers",[]):s.timeline_markers.new(title,frame=frame)
+if planned:
+ from contacts import verify_bake
+ verify_bake(s,casts,spec,baked,prop_objects,target.parent/'world-qc.json')
 # Only the checked external master is muxed. Legacy procedural cues stay inactive.
 if spec.get("audio") or spec.get("foley") or spec.get("sound"):
  if not (target.parent.parent/"audio-plan.json").is_file():

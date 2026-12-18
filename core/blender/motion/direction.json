@@ -1,0 +1,164 @@
+{
+  "preferences": {
+    "physics": "Контакт предшествует неожиданной реакции. Опора неподвижна до отрыва. Учитывать нагрузку и инерцию.",
+    "rig": "Moonstep V3. Не выводить плечо из рукава, не подкашивать колени без причины.",
+    "camera": "Сохранять пространственную логику. Не маскировать дефекты тряской или эффектами.",
+    "acting": "Импульсивный Пип, осторожный Кит, невозмутимый Маркиз. Разнести реакции во времени."
+  },
+  "history": [
+    {
+      "id": "stride",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge and alpine trials.",
+      "fingerprint": "79c9f673bf48655b5dff6ca89ecf5daa71045f0bdd0e7e1adb343f2b76852935",
+      "at": "2026-12-18T16:58:02.141434+00:00"
+    },
+    {
+      "id": "stride",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "79c9f673bf48655b5dff6ca89ecf5daa71045f0bdd0e7e1adb343f2b76852935",
+      "at": "2026-12-18T16:58:02.197514+00:00"
+    },
+    {
+      "id": "vault",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge and alpine trials.",
+      "fingerprint": "a9469a775959e8015efbe9fa0752116f535ae90770dd898281d7df4e1e9e00a4",
+      "at": "2026-12-18T16:58:02.253847+00:00"
+    },
+    {
+      "id": "vault",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "a9469a775959e8015efbe9fa0752116f535ae90770dd898281d7df4e1e9e00a4",
+      "at": "2026-12-18T16:58:02.309877+00:00"
+    },
+    {
+      "id": "shoulder-roll",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge and alpine trials.",
+      "fingerprint": "e1c6f869edb4b082eeaa2ae4afcc9cab6459d4889ab18e613a1f320df1cadabb",
+      "at": "2026-12-18T16:58:02.365286+00:00"
+    },
+    {
+      "id": "shoulder-roll",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "e1c6f869edb4b082eeaa2ae4afcc9cab6459d4889ab18e613a1f320df1cadabb",
+      "at": "2026-12-18T16:58:02.420468+00:00"
+    },
+    {
+      "id": "stance",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge and alpine trials.",
+      "fingerprint": "a6f8b0f862e34846f4946d3d33538f3b0b0d2b0a603dfc9eacc3335c159f8424",
+      "at": "2026-12-18T16:58:02.475652+00:00"
+    },
+    {
+      "id": "stance",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "a6f8b0f862e34846f4946d3d33538f3b0b0d2b0a603dfc9eacc3335c159f8424",
+      "at": "2026-12-18T16:58:02.531224+00:00"
+    },
+    {
+      "id": "slip-under",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge trial.",
+      "fingerprint": "964c25d0f95eb2aef39c63b20804ec78dac2251c56f274aa5ad543451b4a5d04",
+      "at": "2026-12-18T16:58:02.586550+00:00"
+    },
+    {
+      "id": "slip-under",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "964c25d0f95eb2aef39c63b20804ec78dac2251c56f274aa5ad543451b4a5d04",
+      "at": "2026-12-18T16:58:02.642317+00:00"
+    },
+    {
+      "id": "low-sweep",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge trial.",
+      "fingerprint": "67dc5d3f61db3e871f709f58496cb4fa9f24723254460c337f10bc8c08e511b3",
+      "at": "2026-12-18T16:58:02.697795+00:00"
+    },
+    {
+      "id": "low-sweep",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "67dc5d3f61db3e871f709f58496cb4fa9f24723254460c337f10bc8c08e511b3",
+      "at": "2026-12-18T16:58:02.753603+00:00"
+    },
+    {
+      "id": "unbalance",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge trial.",
+      "fingerprint": "bc2ec61ed50ef883136a9d99326f3b7f72ff348442aa302247f15df12d30b9f2",
+      "at": "2026-12-18T16:58:02.810065+00:00"
+    },
+    {
+      "id": "unbalance",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "bc2ec61ed50ef883136a9d99326f3b7f72ff348442aa302247f15df12d30b9f2",
+      "at": "2026-12-18T16:58:02.866163+00:00"
+    },
+    {
+      "id": "tabby",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge trial.",
+      "fingerprint": "ca3e94cf9e0036330f0f3269251ed422768f29a5e0894869b4f0376e07679660",
+      "at": "2026-12-18T16:58:02.921516+00:00"
+    },
+    {
+      "id": "tabby",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "ca3e94cf9e0036330f0f3269251ed422768f29a5e0894869b4f0376e07679660",
+      "at": "2026-12-18T16:58:02.977076+00:00"
+    },
+    {
+      "id": "prowl",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge trial.",
+      "fingerprint": "9feeef8354f85fc3d663788096e028f4bcf32629f5358c9dc6bcdae1b54fb567",
+      "at": "2026-12-18T16:58:03.033366+00:00"
+    },
+    {
+      "id": "prowl",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "9feeef8354f85fc3d663788096e028f4bcf32629f5358c9dc6bcdae1b54fb567",
+      "at": "2026-12-18T16:58:03.088341+00:00"
+    },
+    {
+      "id": "pounce",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge trial.",
+      "fingerprint": "b3f969146671d9f9f4dea124124ff6fb6be97e2508aec88e6196d69576a5aa05",
+      "at": "2026-12-18T16:58:03.143804+00:00"
+    },
+    {
+      "id": "pounce",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "b3f969146671d9f9f4dea124124ff6fb6be97e2508aec88e6196d69576a5aa05",
+      "at": "2026-12-18T16:58:03.199264+00:00"
+    },
+    {
+      "id": "grip-transfer",
+      "status": "Technical Passed",
+      "note": "V3 stage coordinates, Blender controls, motion-report and decoded draft. Bridge trial.",
+      "fingerprint": "e0f85a24fed82b033895dfb00c0ef24ea4067a3968791995d1a9c8e903304fd3",
+      "at": "2026-12-18T16:58:03.254533+00:00"
+    },
+    {
+      "id": "grip-transfer",
+      "status": "Pending Approval",
+      "note": "Draft review only. No user decision recorded.",
+      "fingerprint": "e0f85a24fed82b033895dfb00c0ef24ea4067a3968791995d1a9c8e903304fd3",
+      "at": "2026-12-18T16:58:03.310156+00:00"
+    }
+  ]
+}

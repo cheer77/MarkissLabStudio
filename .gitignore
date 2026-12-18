@@ -15,6 +15,7 @@
 !/.agents/skills/
 /.agents/skills/*
 !/.agents/skills/markiss-sound-direction/
+!/.agents/skills/markiss-animation-direction/
 !/core/audio/
 /.claude/
 /.codex/

@@ -1,0 +1,13 @@
+[
+["stride",["Pip","Kit","Ember"],"locomotion","Walk to run, accelerate or brake over planted steps",90,["distance","steps","entry","exit","surface","load"],["plant","swing","plant"],["alternating feet"],["FootContact"],{}],
+["vault",["Pip","Kit","Ember"],"acrobatics","Ballistic obstacle jump from a running stride",72,["distance","height","velocity","rise","tuck","push","surface","load","absorption"],["plant","launch","apex","reach","landing"],["takeoff foot","landing foot"],["JumpTakeoff","Landing"],{"speed":false}],
+["shoulder-roll",["Pip","Kit","Ember"],"acrobatics","Landing roll through hand, shoulder and folded back",54,["distance","absorption","exit"],["landing","brace","tuck","open","plant"],["palm","back","foot"],["Roll"],{}],
+["stance",["Pip","Kit","Ember"],"acting","Act, listen, anticipate or recover in balance",60,["lean","sink","look","reach","load"],["plant","settle","plant"],["feet"],[],{}],
+["slip-under",["Pip","Kit","Ember"],"combat","Dodge beneath a passing attack with planted feet",65,["lean","sink","look","reach"],["plant","duck","hold","plant"],["feet"],["Dodge"],{}],
+["low-sweep",["Pip","Kit","Ember"],"combat","Low sweep with anchored support and recoil",78,["reach","hit","sink"],["plant","coil","contact","plant"],["foot to foot"],["WeaponImpact"],{}],
+["unbalance",["Pip","Kit","Ember"],"reactions","Lose balance after contact, recoil and fall from a ledge",100,["mass","impulse","release","spin","gravity"],["plant","stagger","drop","fall"],["trigger","last support"],["CharacterFall","WaterSplash"],{"speed":false}],
+["tabby",["Markiss"],"animals","Cat sit, turn, delayed ear flick and deadpan reaction",120,["ears","turn","voice","sit","blink"],["sit","listen","look","sit"],["four paws"],["CatReaction"],{"dependencies":["Markiss.sit","Markiss.meow"]}],
+["prowl",["Markiss"],"animals","Distance phased four beat cat walk",130,["distance","stride","entry","exit"],["stand","transfer","stand"],["individual paws"],["PawContact"],{"dependencies":["Markiss.walk"]}],
+["pounce",["Markiss"],"animals","Cat jump, midair catch and soft landing",80,["height","distance","rise","tuck"],["stand","compress","extend","land","stand"],["fore then hind paws"],["JumpTakeoff","PawContact"],{"dependencies":["Markiss.jump"],"speed":false}],
+["grip-transfer",["Pip","Kit","Ember"],"interactions","Pick up, grip, tug and transfer shared object via local anchors",60,["anchor","approach","release","mass","angle"],["reach","hold","release"],["one or more hands"],["Grip","Release"],{"objects":["rigid prop"]}]
+]

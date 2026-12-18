@@ -80,13 +80,16 @@ def encode(work, name, final):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, epilog="Audio tools: python3 studio.py audio --help")
     parser.add_argument("name")
-    parser.add_argument("--build", action="store_true", help="assemble a new scene from scene.json")
+    parser.add_argument("--build", action="store_true", help="compile animation-plan.json and render")
+    parser.add_argument("--legacy-build", action="store_true", help="import a pre-plan V3 scene.json")
     parser.add_argument("--scene", type=Path, help="existing local .blend")
     parser.add_argument("--final", metavar="APPROVAL")
     args = parser.parse_args()
     name = args.name
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name):
         parser.error("Use a lowercase video slug")
+    if args.legacy_build and (args.build or args.scene or args.final is not None):
+        parser.error("Use --legacy-build on its own")
     final = args.final is not None
     if final and (args.final != APPROVAL or args.build or args.scene):
         parser.error("Final requires explicit approval of the last draft scene")
@@ -101,6 +104,24 @@ def main():
         (ROOT/kind).mkdir(exist_ok=True)
     folder.mkdir(parents=True, exist_ok=True)
     receipt = folder/"draft.json"
+    if args.build:
+        from core.blender.motion.plan import compile_plan
+        if not (folder/"animation-plan.json").is_file():
+            parser.error("Provide temporary/<name>/animation-plan.json for prompt builds. Existing .blend files use --scene")
+        if (ROOT/"projects"/name/"scene.json").exists():
+            parser.error("Preserve the authored scene.json. Build the new plan under a distinct name")
+        audio_python()
+        spec = compile_plan(folder)
+        if spec["sound"]:
+            from core.audio.cli import main as audio_command
+            cues = folder/"cues.json"
+            if not cues.is_file():
+                parser.error("Provide marker-based cues.json")
+            if any(not c.get("marker") or "start" in c or "contact" in c
+                   for c in json.loads(cues.read_text())["cues"]):
+                parser.error("Planned animation requires sound cues bound to timeline markers")
+            for command in (["plan",name,str(cues)],["mix",name],["licenses",name],["check",name]):
+                audio_command(["--offline",*command])
     sound = publication = None
     if (folder/"audio-plan.json").exists() or (folder/"audio-mix.json").exists():
         audio_python()
@@ -123,7 +144,20 @@ def main():
             parser.error("Render a draft first")
         draft = json.loads(receipt.read_text())
         scene = ROOT/draft["source"]
-    elif args.build:
+    elif args.build or args.legacy_build:
+        if args.legacy_build:
+            from core.blender.motion.catalog import allowed, catalog
+            path = ROOT/"projects"/name/"scene.json"
+            if not path.exists():
+                path = folder/"scene.json"
+            legacy = json.loads(path.read_text())
+            if legacy.get("animation") or (folder/"animation-plan.json").exists():
+                parser.error("Use --build for planned scenes")
+            index = catalog()
+            for actor in legacy["actors"]:
+                for action in actor["actions"]:
+                    if "clip" in action:
+                        allowed(index[action["clip"]])
         scene = build(name, folder)
     else:
         scene = args.scene or ROOT/"projects"/name/"scene.blend"
@@ -153,6 +187,11 @@ def main():
     movie = encode(work, name, final)
     if sha(scene) != identity["sha256"]:
         parser.error("Source changed during render")
+    if args.build:
+        alias = folder/"scene.blend"
+        if not alias.exists() or (receipt.exists() and sha(alias)==json.loads(receipt.read_text()).get("sha256")):
+            shutil.copyfile(scene,work/"scene.blend")
+            (work/"scene.blend").replace(alias)
     if final:
         result.mkdir(parents=True, exist_ok=True)
         output = result/movie.name
@@ -178,7 +217,10 @@ def audio_python():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["audio"] and len(sys.argv)>2 and sys.argv[2] not in ("--scene","--build","--final"):
+    if sys.argv[1:2] == ["motion"] and len(sys.argv)>2 and not sys.argv[2].startswith("--"):
+        from core.blender.motion.cli import entry
+        entry()
+    elif sys.argv[1:2] == ["audio"] and len(sys.argv)>2 and sys.argv[2] not in ("--scene","--build","--final"):
         audio_python()
         from core.audio.cli import entry
         entry()
