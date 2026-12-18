@@ -2,6 +2,7 @@
 
 from math import pi
 
+from . import performance, combat
 from .catalog import PEOPLE, allowed, catalog, check_samples, digest, pivot, read, write
 from .quality import verify
 from .solve import ACT, ease, generate, ik, mix, point, sample
@@ -156,7 +157,19 @@ def transitions(actor, index, g):
     rig = actor["model"]
     for a in actor["actions"]:
         prev = out[-1] if out else None
-        data = list(generate(a, rig, (x, y), prev, index[a["motion"]], g))
+        if a["motion"] in combat.NAMES:
+            data = list(combat.controls(a, rig, (x, y), prev, g))
+        else:
+            data = list(generate(a, rig, (x, y), prev, index[a["motion"]], g))
+        v2 = a["parameters"].get("mechanics", 1) == 2
+        if v2:
+            performance.apply(data, rig, a, (x, y), prev)
+        if a["parameters"].get("low_exit") and a["motion"]=="shoulder-roll":
+            for j,row in enumerate(data):
+                combat.crouch_exit(row, j/len(data), y)
+                for k in ("Foot.Near","Foot.Far"):
+                    if j>len(data)*.7 and row[k][1]<=y+9.03:
+                        row[k]=data[-1][k][:]
         # Tangent-preserving inertialization of free channels. Contacts are solved last.
         n = a["transition"]
         if prev and n:
@@ -182,6 +195,10 @@ def transitions(actor, index, g):
                     -1 if rig == "Ember" else 1,
                     None if a["motion"] == "unbalance" else y,
                 )
+                if v2 and a["motion"] == "stride":
+                    performance.arms(
+                        row, performance.running(a["parameters"], len(data))
+                    )
         out += data
         p = a["parameters"]
         if index[a["motion"]]["source"] == "generator":
@@ -213,7 +230,12 @@ def objects(plan, cast, tracks, events):
         curve = []
         for f in range(1, n + 1):
             row = next(r for r in obj["route"] if r["start"] <= f <= r["end"])
-            pos = sample(row["keys"], f - row["start"])
+            if row.get("sampled"):
+                key=row["keys"][f-row["start"]]
+                require(key[0]==f-row["start"], "Non-contiguous prop track")
+                pos=key[1:]
+            else:
+                pos = sample(row["keys"], f - row["start"])
             if row.get("follow"):
                 a = row["follow"]
                 base = world(cast[a], tracks[a][f - 1], row.get("channel", "Hip"))
@@ -323,7 +345,18 @@ def compile_plan(folder):
         samples=digest(tracks),
         props=[],
         responses=report["responses"],
+        support_checks=[row[:4] for row in report["supports"]]
+        + [
+            [test["actor"], test["channel"], *test["frames"]]
+            for test in plan.get("checks", [])
+            if test["type"] == "support"
+        ],
+        support_tolerance=report["limits"]["slip"],
     )
+    if plan.get("native"):
+        spec.update(native=True, combat_contacts=plan.get("combat_contacts", []), effects=plan.get("effects", []), trails=plan.get("trails", []))
+        spec["pose_keys"] = {a["id"]: sorted({f for b in a["actions"] for f in
+            [b["start"], b["end"], *[b["start"]+k[0] for k in b["parameters"].get("poses", [])]]}) for a in cast.values()}
     for a in cast.values():
         spec["actors"].append(
             {k: v for k, v in a.items() if k not in ("actions", "origin")}
@@ -339,6 +372,7 @@ def compile_plan(folder):
                     "at": obj["at"],
                     "shapes": obj["shapes"],
                     "keys": props[obj["id"]],
+                    **({"widths":obj["widths"]} if "widths" in obj else {}),
                 }
             )
     spec["samples"] = digest(tracks)
@@ -378,6 +412,8 @@ def direct(folder, brief):
         for i, a in enumerate(actor["actions"]):
             r = index[a["motion"]]
             p = a.setdefault("parameters", {})
+            if a["motion"] in performance.SUPPORTED:
+                p.setdefault("mechanics", 2)
             length = a.pop("frames", r["frames"])
             if a["motion"] in ("vault", "pounce") and "height" in p:
                 trajectory = flight(

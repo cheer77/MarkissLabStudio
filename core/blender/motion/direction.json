@@ -159,6 +159,314 @@
       "note": "Draft review only. No user decision recorded.",
       "fingerprint": "e0f85a24fed82b033895dfb00c0ef24ea4067a3968791995d1a9c8e903304fd3",
       "at": "2026-12-18T16:58:03.310156+00:00"
+    },
+    {
+      "id": "stride",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "79bff5330da293781605e073c302ae89f85abbfac70fa43ed28ec740a6d1e922",
+      "at": "2026-12-18T17:26:42.201755+00:00"
+    },
+    {
+      "id": "stride",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "79bff5330da293781605e073c302ae89f85abbfac70fa43ed28ec740a6d1e922",
+      "at": "2026-12-18T17:26:42.259390+00:00"
+    },
+    {
+      "id": "vault",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "a3baaf02bdcd495c15fe2b68e62d8e1107b7b38125938ad1d8754ab3acd3c7bc",
+      "at": "2026-12-18T17:26:42.316140+00:00"
+    },
+    {
+      "id": "vault",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "a3baaf02bdcd495c15fe2b68e62d8e1107b7b38125938ad1d8754ab3acd3c7bc",
+      "at": "2026-12-18T17:26:42.373451+00:00"
+    },
+    {
+      "id": "shoulder-roll",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "37122d86ca0592f1f993e033619f712696f79022eb848bc4ab2684aa3bf36563",
+      "at": "2026-12-18T17:26:42.430200+00:00"
+    },
+    {
+      "id": "shoulder-roll",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "37122d86ca0592f1f993e033619f712696f79022eb848bc4ab2684aa3bf36563",
+      "at": "2026-12-18T17:26:42.486544+00:00"
+    },
+    {
+      "id": "stance",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "c0137569c5fa1f4d39268d13e33abc2bc3b22ed2c75b0544374105623fb040d2",
+      "at": "2026-12-18T17:26:42.543678+00:00"
+    },
+    {
+      "id": "stance",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "c0137569c5fa1f4d39268d13e33abc2bc3b22ed2c75b0544374105623fb040d2",
+      "at": "2026-12-18T17:26:42.601121+00:00"
+    },
+    {
+      "id": "slip-under",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "cc914009e5faac79907cd6f6f4b3d73f82793de01d06720b540067f06473b161",
+      "at": "2026-12-18T17:26:42.658248+00:00"
+    },
+    {
+      "id": "slip-under",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "cc914009e5faac79907cd6f6f4b3d73f82793de01d06720b540067f06473b161",
+      "at": "2026-12-18T17:26:42.715831+00:00"
+    },
+    {
+      "id": "low-sweep",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "49755d68710be2ad28a1c517e746a9a3dbd086edad98e47c4872ca41f7c06faf",
+      "at": "2026-12-18T17:26:42.773317+00:00"
+    },
+    {
+      "id": "low-sweep",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "49755d68710be2ad28a1c517e746a9a3dbd086edad98e47c4872ca41f7c06faf",
+      "at": "2026-12-18T17:26:42.830944+00:00"
+    },
+    {
+      "id": "unbalance",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "10dca883da1623cec5aa562b6a7446090f8f3a7f781ce19d185e9db389dec3fe",
+      "at": "2026-12-18T17:26:42.904506+00:00"
+    },
+    {
+      "id": "unbalance",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "10dca883da1623cec5aa562b6a7446090f8f3a7f781ce19d185e9db389dec3fe",
+      "at": "2026-12-18T17:26:42.961884+00:00"
+    },
+    {
+      "id": "tabby",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "d806459bef88a5e921f238a4a81d1bc3e9618083b1646f1ef4b42a7bb041388b",
+      "at": "2026-12-18T17:26:43.019170+00:00"
+    },
+    {
+      "id": "tabby",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "d806459bef88a5e921f238a4a81d1bc3e9618083b1646f1ef4b42a7bb041388b",
+      "at": "2026-12-18T17:26:43.076530+00:00"
+    },
+    {
+      "id": "prowl",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "8c9bd005426a2b72557414804009c384de6a7e0a0f288ab77ea9853f5a95744a",
+      "at": "2026-12-18T17:26:43.133482+00:00"
+    },
+    {
+      "id": "prowl",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "8c9bd005426a2b72557414804009c384de6a7e0a0f288ab77ea9853f5a95744a",
+      "at": "2026-12-18T17:26:43.191379+00:00"
+    },
+    {
+      "id": "pounce",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "3acfeb87f1d5610d43a31906b9a4793c9bb05e02bd1041929290fb8eb1a16895",
+      "at": "2026-12-18T17:26:43.249018+00:00"
+    },
+    {
+      "id": "pounce",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "3acfeb87f1d5610d43a31906b9a4793c9bb05e02bd1041929290fb8eb1a16895",
+      "at": "2026-12-18T17:26:43.306325+00:00"
+    },
+    {
+      "id": "grip-transfer",
+      "status": "Technical Passed",
+      "note": "The Stolen Fish V2. Blender V3 evaluated controls, supports and markers over 1200 frames. Draft decoded and V1 tracks reproduced.",
+      "fingerprint": "6af1bbfe19d7b6e786ca0f8e87e5d76c36af9d69fcff9bd8788d4e96eae2b6f4",
+      "at": "2026-12-18T17:26:43.363540+00:00"
+    },
+    {
+      "id": "grip-transfer",
+      "status": "Pending Approval",
+      "note": "The Stolen Fish V2 preview. Awaiting artistic review.",
+      "fingerprint": "6af1bbfe19d7b6e786ca0f8e87e5d76c36af9d69fcff9bd8788d4e96eae2b6f4",
+      "at": "2026-12-18T17:26:43.420584+00:00"
+    },
+    {
+      "id": "stride",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "bbd8fee783896c80681ebd789d4d3d03462c26313183d754db1202774c794b46",
+      "at": "2026-12-18T18:05:43.148586+00:00"
+    },
+    {
+      "id": "stride",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "bbd8fee783896c80681ebd789d4d3d03462c26313183d754db1202774c794b46",
+      "at": "2026-12-18T18:05:43.207794+00:00"
+    },
+    {
+      "id": "shoulder-roll",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "a198ee70b53627eb6d400b2ba9bc2dbfec1b4d058e250f4271687df6aa029308",
+      "at": "2026-12-18T18:05:43.265653+00:00"
+    },
+    {
+      "id": "shoulder-roll",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "a198ee70b53627eb6d400b2ba9bc2dbfec1b4d058e250f4271687df6aa029308",
+      "at": "2026-12-18T18:05:43.324406+00:00"
+    },
+    {
+      "id": "unbalance",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "879fb74db7d1a04e1da1f9ffe55db5c72132476097fd146887e21f47e0c46c56",
+      "at": "2026-12-18T18:05:43.382307+00:00"
+    },
+    {
+      "id": "unbalance",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "879fb74db7d1a04e1da1f9ffe55db5c72132476097fd146887e21f47e0c46c56",
+      "at": "2026-12-18T18:05:43.439889+00:00"
+    },
+    {
+      "id": "tabby",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "768d4a7fbacac80c588b6d2b7c79717f8f962440f9e5483bcdc1ea9834a45730",
+      "at": "2026-12-18T18:05:43.498619+00:00"
+    },
+    {
+      "id": "tabby",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "768d4a7fbacac80c588b6d2b7c79717f8f962440f9e5483bcdc1ea9834a45730",
+      "at": "2026-12-18T18:05:43.556562+00:00"
+    },
+    {
+      "id": "prowl",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "aed0b2275791a456a41c51b1bb684d5e9bd1cec07e9ed2a69b46507626ca4aa2",
+      "at": "2026-12-18T18:05:43.614507+00:00"
+    },
+    {
+      "id": "prowl",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "aed0b2275791a456a41c51b1bb684d5e9bd1cec07e9ed2a69b46507626ca4aa2",
+      "at": "2026-12-18T18:05:43.672546+00:00"
+    },
+    {
+      "id": "pounce",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "e55d76d51ff51b1b7989328c73e668a494fcbfd65e655fd2ac2a3bbe8f921090",
+      "at": "2026-12-18T18:05:43.730540+00:00"
+    },
+    {
+      "id": "pounce",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "e55d76d51ff51b1b7989328c73e668a494fcbfd65e655fd2ac2a3bbe8f921090",
+      "at": "2026-12-18T18:05:43.790428+00:00"
+    },
+    {
+      "id": "grip-transfer",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "64effcf5788cee47ac358b81b99e43c4d129e755e2a01c2e664861d08c1165f1",
+      "at": "2026-12-18T18:05:43.848538+00:00"
+    },
+    {
+      "id": "grip-transfer",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "64effcf5788cee47ac358b81b99e43c4d129e755e2a01c2e664861d08c1165f1",
+      "at": "2026-12-18T18:05:43.906770+00:00"
+    },
+    {
+      "id": "guard-phrase",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "b9fc484095d60cbeba04b313dbfb134dfb7bdb9c9d04d0a96de0a11f3fbddfb6",
+      "at": "2026-12-18T18:05:43.964472+00:00"
+    },
+    {
+      "id": "guard-phrase",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "b9fc484095d60cbeba04b313dbfb134dfb7bdb9c9d04d0a96de0a11f3fbddfb6",
+      "at": "2026-12-18T18:05:44.021931+00:00"
+    },
+    {
+      "id": "tuck-flip",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "0c16f0e1122ece77971a4cb4100a84da348412b2ceb93fd1c5e94e1361aea530",
+      "at": "2026-12-18T18:05:44.080147+00:00"
+    },
+    {
+      "id": "tuck-flip",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "0c16f0e1122ece77971a4cb4100a84da348412b2ceb93fd1c5e94e1361aea530",
+      "at": "2026-12-18T18:05:44.139536+00:00"
+    },
+    {
+      "id": "back-handspring",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "d868c25e7f7e07556efd1a6b509072dce20779217bf930478e384152f5990509",
+      "at": "2026-12-18T18:05:44.197450+00:00"
+    },
+    {
+      "id": "back-handspring",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "d868c25e7f7e07556efd1a6b509072dce20779217bf930478e384152f5990509",
+      "at": "2026-12-18T18:05:44.255378+00:00"
+    },
+    {
+      "id": "deck-fall",
+      "status": "Technical Passed",
+      "note": "blender-combat-v1 / 1800f. Evaluated world positions, supports, combat contacts and encoded preview checked.",
+      "fingerprint": "546086ed828c4c0257ee17c829010de7d4f12a99af054e3357b480813feb3327",
+      "at": "2026-12-18T18:05:44.313160+00:00"
+    },
+    {
+      "id": "deck-fall",
+      "status": "Pending Approval",
+      "note": "Blender Combat V1 / review copy. Awaiting artistic direction.",
+      "fingerprint": "546086ed828c4c0257ee17c829010de7d4f12a99af054e3357b480813feb3327",
+      "at": "2026-12-18T18:05:44.371350+00:00"
     }
   ]
 }

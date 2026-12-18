@@ -164,11 +164,11 @@ def verify(plan, cast, tracks, props, pins, events, world):
                 hover = (
                     hover + 1
                     if not locks
-                    and name not in ("vault", "pounce", "shoulder-roll", "unbalance")
+                    and name not in ("vault", "pounce", "shoulder-roll", "unbalance", "back-handspring", "tuck-flip", "deck-fall")
                     else 0
                 )
                 test(f, id, "unsupported", hover, tol["hang"])
-                if name in ("vault", "pounce") and f > a["start"] + 1:
+                if name in ("vault", "pounce", "tuck-flip") and f > a["start"] + 1:
                     residual = abs(
                         velocity[1]
                         - (xy(id, root, f - 1)[1] - xy(id, root, f - 2)[1])
@@ -201,6 +201,21 @@ def verify(plan, cast, tracks, props, pins, events, world):
     for name, curve in props.items():
         for i in range(1, len(curve)):
             test(i + 1, name, "jump", dist(curve[i][:2], curve[i - 1][:2]), tol["jump"])
+    for hit in plan.get("combat_contacts", []):
+        f = hit["frame"]
+        source, target = hit["source"], hit["target"]
+        def gap(i):
+            p = (point(props[source][i-1],hit["offset"]) if source in props
+                 else xy(source,hit["channel"],i))
+            return dist(p,xy(target,hit["part"],i))
+        if gap(f)>hit["radius"] or (f>1 and gap(f-1)<=hit["radius"]):
+            flag(f,source,"missed first touch "+hit["event"],gap(f))
+        if [f,hit["event"]] not in events:
+            flag(f,source,"mistimed accent",f)
+        if hit["reaction"] is not None:
+            reaction=hit["reaction"]
+            if not (1<=reaction-f<=5 and any(a["start"]==reaction for a in cast[target]["actions"])):
+                flag(f,target,"reaction onset",reaction)
     for c in plan.get("checks", []):
         a, b = c["frames"]
         id = c["actor"]

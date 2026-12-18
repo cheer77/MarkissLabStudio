@@ -259,7 +259,7 @@ def prop(item):
     for i, (color, vertices) in enumerate(item["shapes"]):
         poly("Detail", color, vertices, i * 0.05, pivot)
     for f, (x, y, a) in enumerate(item["keys"], 1):
-        put(pivot, x, y, 1, 1, a)
+        put(pivot, x, y, item["widths"][f-1] if "widths" in item else 1, 1, a)
         key(pivot, f)
     return pivot
 

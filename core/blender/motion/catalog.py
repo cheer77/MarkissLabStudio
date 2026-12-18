@@ -181,6 +181,9 @@ def catalog():
                     r,
                     (HERE / "solve.py").read_text(),
                     (HERE / "plan.py").read_text(),
+                    (HERE / "performance.py").read_text()
+                    if r["version"] == 2
+                    else (HERE / "combat.py").read_text() if r.get("combat") else None,
                     [result[dep]["fingerprint"] for dep in r["dependencies"]],
                 ]
             )
@@ -283,7 +286,7 @@ def decide(id, status, note):
         dest.mkdir(parents=True, exist_ok=True)
         if not (dest / "definition.json").exists():
             if r["source"] == "generator":
-                for file in ("solve.py", "plan.py"):
+                for file in ("solve.py", "plan.py", "performance.py", "combat.py"):
                     (dest / file).write_bytes((HERE / file).read_bytes())
             elif isinstance(r["source"], list):
                 rig, a, b = r["source"]

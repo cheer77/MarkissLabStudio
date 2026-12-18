@@ -95,7 +95,7 @@ def insert(bus, event, file):
     n = (e["end"]-e["start"]+1)*FRAME
     start = (e["start"]-1)*FRAME
     distance = max(1,e["distance"])
-    filters = ["highpass=f=35",f"lowpass=f={max(2400,19000/distance**.42)}"]
+    filters = [f"highpass=f={float(e.get('highpass_hz',35))}",f"lowpass=f={max(2400,19000/distance**.42)}"]
     if e["type"] in SPEECH:
         filters += ["highpass=f=75","equalizer=f=3000:t=q:w=1:g=1.8",
                     "acompressor=threshold=0.085:ratio=2.4:attack=8:release=110"]

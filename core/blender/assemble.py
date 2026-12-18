@@ -59,7 +59,7 @@ def add(actor):
  if planned:
   for ob in group.objects:
    if ob.name.startswith(('Grounding','Contact','Cat shadow')):ob.hide_render=True
-  for f,sign in actor.get('turns',[]):
+  for f,sign in ([] if spec.get('native') else actor.get('turns',[])):
    head=controls['Head']
    for frame,sx in [(1,1),(f-3,-sign),(f,sign)]:
     head.scale.x=sx;head.keyframe_insert(data_path='scale',index=0,frame=frame)
@@ -71,6 +71,11 @@ def add(actor):
     strength=max(0,min(1,1-(y-(0 if name=='Markiss' else 105))/270)) if y>=0 else 0
     stage.put(shadow,-x if actor.get('mirror') else x,1,(50 if name=='Markiss' else 68)*strength,3*strength)
     landscape.key(shadow,f)
+ if planned and spec.get('native'):
+  from motion import native
+  native.dress(group,actor,controls)
+  native.drive(actor,controls,baked[actor['id']],spec)
+  return controls
  for ev in ([dict(at=1,origin='shot')] if planned else actor.get('actions',[])):
   if planned:
    src=name;data=baked[actor['id']]
@@ -122,6 +127,10 @@ if spec.get("audio") or spec.get("foley") or spec.get("sound"):
  if not (target.parent.parent/"audio-plan.json").is_file():
   raise ValueError("Prepare a licensed audio plan and mix before building a sound scene")
  s["markiss_audio_required"]=True
+ if spec.get('native'):
+  guide=s.sequence_editor_create().strips.new_sound("Checked master",str(target.parent.parent/'master.wav'),1,1)
+  guide.sound.pack()
+  s.render.use_sequencer=False
 s["markiss_spec_sha256"]=hashlib.sha256(source.read_bytes()).hexdigest()
 for screen in bpy.data.screens:
  for area in screen.areas:

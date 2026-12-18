@@ -60,7 +60,8 @@ def cue(cat, c, start, end, used, name):
                 distance=c.get("distance",1),intensity=intensity,physics=physical,offset=c.get("offset",0),
                 fade_in=c.get("fade_in",fade),fade_out=c.get("fade_out",fade),mood=c.get("mood",a["mood"]),
                 binding=binding,priority=c.get("priority",5),acoustics=c.get("acoustics","outside"),
-                automation=c.get("automation",[]),text=c.get("text",""))
+                automation=c.get("automation",[]),text=c.get("text",""),
+                highpass_hz=c.get("highpass_hz",35))
 
 
 def create(cat, folder, spec):
@@ -113,6 +114,8 @@ def validate(cat,folder,plan):
                 and 0<e["intensity"]<=2 and 0<e["distance"]<=10000 and 0<=e["priority"]<=10
                 and all(0<e["physics"][p]<=1e6 for p in ("mass","force","size","speed"))
                 and e["acoustics"] in ("outside","room","hall","cave"),"Invalid mix parameters")
+        require(isinstance(e.get("highpass_hz",35),(int,float)) and 20<=e.get("highpass_hz",35)<=1200,
+                "Invalid highpass frequency")
         duration = (end-start+1)/60
         require(0<=e["fade_in"] and 0<=e["fade_out"] and e["fade_in"]+e["fade_out"]<=duration+.00001,
                 f"Invalid fades {e['id']}")
